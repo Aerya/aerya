@@ -45,9 +45,9 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 #### Au hasard du blog
 
 <p>
-  <a href="https://upandclear.org/2022/01/21/android-12-snow-cone-pour-samsung-galaxy-note-9/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/11/upandclear-generique-300x300.jpg" width="120" alt="Android 12 « Snow Cone » pour Samsung Galaxy Note 9" /></a>
-  <a href="https://upandclear.org/2022/01/21/android-12-snow-cone-pour-samsung-galaxy-note-9/"><b>Android 12 « Snow Cone » pour Samsung Galaxy Note 9</b></a><br/>
-  <sub>21 jan 2022</sub>
+  <a href="https://upandclear.org/2016/11/21/proxmox-renommer-un-container/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/11/upandclear-generique-300x300.jpg" width="120" alt="ProxMox : renommer un container" /></a>
+  <a href="https://upandclear.org/2016/11/21/proxmox-renommer-un-container/"><b>ProxMox : renommer un container</b></a><br/>
+  <sub>21 nov 2016</sub>
 </p>
 <br clear="left"/>
 <!-- BLOG:END -->
