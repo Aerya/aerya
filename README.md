@@ -45,9 +45,9 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 #### Au hasard du blog
 
 <p>
-  <a href="https://upandclear.org/2021/12/12/ferdi-le-docker-a-change-attention-a-la-maj/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/11/upandclear-generique-300x300.jpg" width="120" alt="Ferdi: le Docker a changé, attention à la MàJ… (qui va foirer)" /></a>
-  <a href="https://upandclear.org/2021/12/12/ferdi-le-docker-a-change-attention-a-la-maj/"><b>Ferdi: le Docker a changé, attention à la MàJ… (qui va foirer)</b></a><br/>
-  <sub>12 déc 2021</sub>
+  <a href="https://upandclear.org/2026/01/19/stremio-applications-alternatives-pour-androidtv-avec-nuvio-realstream-et-aurora/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/01/une-2472-300x300.jpg" width="120" alt="Stremio : applications alternatives pour AndroidTV avec Nuvio, RealStream et Aurora" /></a>
+  <a href="https://upandclear.org/2026/01/19/stremio-applications-alternatives-pour-androidtv-avec-nuvio-realstream-et-aurora/"><b>Stremio : applications alternatives pour AndroidTV avec Nuvio, RealStream et Aurora</b></a><br/>
+  <sub>19 jan 2026</sub>
 </p>
 <br clear="left"/>
 <!-- BLOG:END -->
@@ -66,7 +66,7 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 - [**AdGuardFilters-pour-iOS**](https://github.com/Aerya/AdGuardFilters-pour-iOS)
   Filtres AdGuard optimisés pour iOS, destinés à renforcer le blocage sur mobile. Le dépôt sert de source maintenue pour appliquer ces règles facilement.
 
-- ★ 175 · [**Dockge-Enhanced**](https://github.com/Aerya/Dockge-Enhanced)
+- ★ 176 · [**Dockge-Enhanced**](https://github.com/Aerya/Dockge-Enhanced)
   Fork de Dockge qui ajoute surveillance d'images, scans Trivy, sauvegardes Restic et suivi des ressources Docker. Pensé pour centraliser la maintenance d'un homelab.
 
 - ★ 44 · [**tracker-dashboard**](https://github.com/Tracker-Dashboard/tracker-dashboard)
