@@ -14,6 +14,13 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 #### Les derniers
 
 <p>
+  <a href="https://upandclear.org/2026/12/02/ether-remix-ma-mediatheque-mes-regles-ma-musique-quelques-semaines-apres/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/12/ether-remix-entete-300x300.jpg" width="72" alt="Ether-Remix : ma médiathèque, mes règles, ma musique – 28 jours plus tard" /></a>
+  <a href="https://upandclear.org/2026/12/02/ether-remix-ma-mediatheque-mes-regles-ma-musique-quelques-semaines-apres/"><b>Ether-Remix : ma médiathèque, mes règles, ma musique – 28 jours plus tard</b></a><br/>
+  <sub>2 déc 2026</sub>
+</p>
+<br clear="left"/>
+
+<p>
   <a href="https://upandclear.org/2026/11/24/rolling-release-et-ia-mon-garuda-serait-il-plus-sur-que-mes-serveurs-debian/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/11/garuda-rolling-release-une-300x300.png" width="72" alt="Rolling release et IA : mon Garuda serait-il plus sûr que mes serveurs Debian ?" /></a>
   <a href="https://upandclear.org/2026/11/24/rolling-release-et-ia-mon-garuda-serait-il-plus-sur-que-mes-serveurs-debian/"><b>Rolling release et IA : mon Garuda serait-il plus sûr que mes serveurs Debian ?</b></a><br/>
   <sub>24 nov 2026</sub>
@@ -34,20 +41,13 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 </p>
 <br clear="left"/>
 
-<p>
-  <a href="https://upandclear.org/2026/11/16/seedstrem-laddon-stremio-pour-telecharger-seeder-des-torrents/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/11/une-4498-300x300.jpg" width="72" alt="SeedStrem : l’addon Stremio pour télécharger/seeder des torrents" /></a>
-  <a href="https://upandclear.org/2026/11/16/seedstrem-laddon-stremio-pour-telecharger-seeder-des-torrents/"><b>SeedStrem : l’addon Stremio pour télécharger/seeder des torrents</b></a><br/>
-  <sub>16 nov 2026</sub>
-</p>
-<br clear="left"/>
-
 
 #### Au hasard du blog
 
 <p>
-  <a href="https://upandclear.org/2021/05/20/testament-en-ligne-ou-presque/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/11/upandclear-generique-300x300.jpg" width="120" alt="Testament en ligne, ou presque" /></a>
-  <a href="https://upandclear.org/2021/05/20/testament-en-ligne-ou-presque/"><b>Testament en ligne, ou presque</b></a><br/>
-  <sub>20 mai 2021</sub>
+  <a href="https://upandclear.org/2026/05/08/jellyfin-100-streaming-via-gelato-et-aiostreams-addon-stremio/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/05/une-2994-300x300.jpg" width="120" alt="Jellyfin : 100% streaming via Gelato et AIOStreams (addon Stremio)" /></a>
+  <a href="https://upandclear.org/2026/05/08/jellyfin-100-streaming-via-gelato-et-aiostreams-addon-stremio/"><b>Jellyfin : 100% streaming via Gelato et AIOStreams (addon Stremio)</b></a><br/>
+  <sub>8 mai 2026</sub>
 </p>
 <br clear="left"/>
 <!-- BLOG:END -->
@@ -57,14 +57,11 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 <!-- REPOS:START -->
 ### Dernières mises à jour
 
-- ★ 179 · [**Dockge-Enhanced**](https://github.com/Aerya/Dockge-Enhanced)
-  Fork de Dockge qui ajoute surveillance d'images, scans Trivy, sauvegardes Restic et suivi des ressources Docker. Pensé pour centraliser la maintenance d'un homelab.
-
-- ★ 1 · [**Shield-Controller**](https://github.com/Aerya/Shield-Controller)
-  Shield Controller permet de gérer votre NVIDIA Shield / Android TV depuis un navigateur, offrant des fonctionnalités telles que le contrôle à distance, la gestion des applications et des informations système détaillées.
-
 - ★ 8 · [**Ether-Remix**](https://github.com/Remix-Media/Ether-Remix)
   Ether-Remix est un serveur multimédia à la demande basé sur Ether, enrichi d'un catalogue français, de bibliothèques personnalisées et du streaming musical. Il agrège vos sources distantes et fichiers locaux pour une lecture fluide dans vos applications habituelles.
+
+- ★ 181 · [**Dockge-Enhanced**](https://github.com/Aerya/Dockge-Enhanced)
+  Fork de Dockge qui ajoute surveillance d'images, scans Trivy, sauvegardes Restic et suivi des ressources Docker. Pensé pour centraliser la maintenance d'un homelab.
 
 - ★ 1 · [**ddns-updater-enhanced**](https://github.com/Aerya/ddns-updater-enhanced)
   Ce projet Go, DDNS Updater Enhanced, offre un outil de mise à jour DNS dynamique avec une interface web complète pour gérer les entrées. Il prend en charge plus de 50 fournisseurs DNS et permet la gestion via une API REST.
@@ -72,10 +69,13 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 - [**AdGuardFilters-pour-iOS**](https://github.com/Aerya/AdGuardFilters-pour-iOS)
   Filtres AdGuard optimisés pour iOS, destinés à renforcer le blocage sur mobile. Le dépôt sert de source maintenue pour appliquer ces règles facilement.
 
+- ★ 1 · [**Shield-Controller**](https://github.com/Aerya/Shield-Controller)
+  Shield Controller permet de gérer votre NVIDIA Shield / Android TV depuis un navigateur, offrant des fonctionnalités telles que le contrôle à distance, la gestion des applications et des informations système détaillées.
+
 - ★ 16 · [**Gluetun-Companion**](https://github.com/Aerya/Gluetun-Companion)
   Gluetun Companion est une interface web en Python pour gérer le container VPN Gluetun, offrant des benchmarks, une sélection automatique de serveurs, la gestion des containers dépendants et des notifications. Il est compatible avec WireGuard et OpenVPN, et supporte plusieurs fournisseurs VPN comme AirVPN et ProtonVPN.
 
-- ★ 44 · [**tracker-dashboard**](https://github.com/Tracker-Dashboard/tracker-dashboard)
+- ★ 45 · [**tracker-dashboard**](https://github.com/Tracker-Dashboard/tracker-dashboard)
   Tableau de bord qui regroupe les statistiques importantes de trackers au même endroit. Il évite d'ouvrir chaque service séparément pour suivre l'activité.
 
 - ★ 5 · [**stremio-rss-catalog**](https://github.com/Aerya/stremio-rss-catalog)
@@ -92,7 +92,7 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 - ★ 2 · [**ProxySpin**](https://github.com/Aerya/ProxySpin)
   Proxy HTTP rotatif et anonymisant basé sur Tor et des proxys publics. Il fournit aussi un panneau de contrôle web et une extension navigateur.
 
-- [**MiniVid**](https://github.com/Aerya/MiniVid)
+- ★ 1 · [**MiniVid**](https://github.com/Aerya/MiniVid)
   Application pour indexer, lire, taguer et mettre en favoris des vidéos locales. Elle vise une gestion simple d'une bibliothèque vidéo personnelle.
 
 - [**cronitor-cli-docker**](https://github.com/Aerya/cronitor-cli-docker)
