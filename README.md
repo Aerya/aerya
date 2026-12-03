@@ -14,6 +14,13 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 #### Les derniers
 
 <p>
+  <a href="https://upandclear.org/2026/12/02/hydranos-race-hoard-vpn-proxies-client-bittorrent/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/12/hydranos-tuto-entete-300x300.png" width="72" alt="Hydranos : Race, Hoard, VPN et proxies dans un même client BitTorrent" /></a>
+  <a href="https://upandclear.org/2026/12/02/hydranos-race-hoard-vpn-proxies-client-bittorrent/"><b>Hydranos : Race, Hoard, VPN et proxies dans un même client BitTorrent</b></a><br/>
+  <sub>2 déc 2026</sub>
+</p>
+<br clear="left"/>
+
+<p>
   <a href="https://upandclear.org/2026/12/02/ether-remix-ma-mediatheque-mes-regles-ma-musique-quelques-semaines-apres/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/12/ether-remix-entete-300x300.jpg" width="72" alt="Ether-Remix : ma médiathèque, mes règles, ma musique – 28 jours plus tard" /></a>
   <a href="https://upandclear.org/2026/12/02/ether-remix-ma-mediatheque-mes-regles-ma-musique-quelques-semaines-apres/"><b>Ether-Remix : ma médiathèque, mes règles, ma musique – 28 jours plus tard</b></a><br/>
   <sub>2 déc 2026</sub>
@@ -34,20 +41,13 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 </p>
 <br clear="left"/>
 
-<p>
-  <a href="https://upandclear.org/2026/11/19/typetype-un-youtube-auto-heberge-sans-pub-ni-pistage-et-gare-a-adguard/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/11/typetype-une-300x300.png" width="72" alt="TypeType : un YouTube auto-hébergé, sans pub ni pistage (et gare à AdGuard)" /></a>
-  <a href="https://upandclear.org/2026/11/19/typetype-un-youtube-auto-heberge-sans-pub-ni-pistage-et-gare-a-adguard/"><b>TypeType : un YouTube auto-hébergé, sans pub ni pistage (et gare à AdGuard)</b></a><br/>
-  <sub>19 nov 2026</sub>
-</p>
-<br clear="left"/>
-
 
 #### Au hasard du blog
 
 <p>
-  <a href="https://upandclear.org/2026/05/08/jellyfin-100-streaming-via-gelato-et-aiostreams-addon-stremio/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/05/une-2994-300x300.jpg" width="120" alt="Jellyfin : 100% streaming via Gelato et AIOStreams (addon Stremio)" /></a>
-  <a href="https://upandclear.org/2026/05/08/jellyfin-100-streaming-via-gelato-et-aiostreams-addon-stremio/"><b>Jellyfin : 100% streaming via Gelato et AIOStreams (addon Stremio)</b></a><br/>
-  <sub>8 mai 2026</sub>
+  <a href="https://upandclear.org/2026/07/09/remux-le-serveur-jellyfin-remanie-pour-stremio-iptv-webdav-musique-ytdl-et-fichiers-locaux/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/07/une-4091-300x300.jpg" width="120" alt="Remux : le serveur Jellyfin remanié pour Stremio, IPTV, WebDav, musique, ytdl et fichiers locaux" /></a>
+  <a href="https://upandclear.org/2026/07/09/remux-le-serveur-jellyfin-remanie-pour-stremio-iptv-webdav-musique-ytdl-et-fichiers-locaux/"><b>Remux : le serveur Jellyfin remanié pour Stremio, IPTV, WebDav, musique, ytdl et fichiers locaux</b></a><br/>
+  <sub>9 juil 2026</sub>
 </p>
 <br clear="left"/>
 <!-- BLOG:END -->
@@ -57,10 +57,7 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 <!-- REPOS:START -->
 ### Dernières mises à jour
 
-- ★ 8 · [**Ether-Remix**](https://github.com/Remix-Media/Ether-Remix)
-  Ether-Remix est un serveur multimédia à la demande basé sur Ether, enrichi d'un catalogue français, de bibliothèques personnalisées et du streaming musical. Il agrège vos sources distantes et fichiers locaux pour une lecture fluide dans vos applications habituelles.
-
-- ★ 181 · [**Dockge-Enhanced**](https://github.com/Aerya/Dockge-Enhanced)
+- ★ 184 · [**Dockge-Enhanced**](https://github.com/Aerya/Dockge-Enhanced)
   Fork de Dockge qui ajoute surveillance d'images, scans Trivy, sauvegardes Restic et suivi des ressources Docker. Pensé pour centraliser la maintenance d'un homelab.
 
 - ★ 1 · [**ddns-updater-enhanced**](https://github.com/Aerya/ddns-updater-enhanced)
@@ -68,6 +65,12 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 
 - [**AdGuardFilters-pour-iOS**](https://github.com/Aerya/AdGuardFilters-pour-iOS)
   Filtres AdGuard optimisés pour iOS, destinés à renforcer le blocage sur mobile. Le dépôt sert de source maintenue pour appliquer ces règles facilement.
+
+- ★ 8 · [**Ether-Remix**](https://github.com/Remix-Media/Ether-Remix)
+  Ether-Remix est un serveur multimédia à la demande basé sur Ether, enrichi d'un catalogue français, de bibliothèques personnalisées et du streaming musical. Il agrège vos sources distantes et fichiers locaux pour une lecture fluide dans vos applications habituelles.
+
+- ★ 1 · [**MiniVid**](https://github.com/Aerya/MiniVid)
+  Application pour indexer, lire, taguer et mettre en favoris des vidéos locales. Elle vise une gestion simple d'une bibliothèque vidéo personnelle.
 
 - ★ 1 · [**Shield-Controller**](https://github.com/Aerya/Shield-Controller)
   Shield Controller permet de gérer votre NVIDIA Shield / Android TV depuis un navigateur, offrant des fonctionnalités telles que le contrôle à distance, la gestion des applications et des informations système détaillées.
@@ -78,22 +81,19 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 - ★ 45 · [**tracker-dashboard**](https://github.com/Tracker-Dashboard/tracker-dashboard)
   Tableau de bord qui regroupe les statistiques importantes de trackers au même endroit. Il évite d'ouvrir chaque service séparément pour suivre l'activité.
 
-- ★ 5 · [**stremio-rss-catalog**](https://github.com/Aerya/stremio-rss-catalog)
-  Addon Stremio qui génère des catalogues depuis des flux RSS, Prowlarr ou NZBHydra2. Il permet d'intégrer des sources personnalisées directement dans Stremio.
-
 ---
 
 <details>
 <summary>Autres repos</summary>
+
+- ★ 5 · [**stremio-rss-catalog**](https://github.com/Aerya/stremio-rss-catalog)
+  Addon Stremio qui génère des catalogues depuis des flux RSS, Prowlarr ou NZBHydra2. Il permet d'intégrer des sources personnalisées directement dans Stremio.
 
 - ★ 5 · [**nexotv-enhanced**](https://github.com/Aerya/nexotv-enhanced)
   NexoTV Enhanced est un addon Stremio pour IPTV, fork de joaosavi/nexotv, offrant des chaînes TV en direct, des catalogues de films et séries, et des options de configuration avancées. Il inclut la gestion multi-source, la sélection de catégories, l'enrichissement TMDB et des sauvegardes de configuration.
 
 - ★ 2 · [**ProxySpin**](https://github.com/Aerya/ProxySpin)
   Proxy HTTP rotatif et anonymisant basé sur Tor et des proxys publics. Il fournit aussi un panneau de contrôle web et une extension navigateur.
-
-- ★ 1 · [**MiniVid**](https://github.com/Aerya/MiniVid)
-  Application pour indexer, lire, taguer et mettre en favoris des vidéos locales. Elle vise une gestion simple d'une bibliothèque vidéo personnelle.
 
 - [**cronitor-cli-docker**](https://github.com/Aerya/cronitor-cli-docker)
   Image Docker non officielle pour cronitorio/cronitor-cli, construite automatiquement. Pratique pour utiliser le CLI Cronitor dans des stacks conteneurisées.
