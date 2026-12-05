@@ -45,9 +45,9 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 #### Au hasard du blog
 
 <p>
-  <a href="https://upandclear.org/2015/08/23/two-factor-auth-list/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/11/upandclear-generique-300x300.jpg" width="120" alt="Two Factor Auth list" /></a>
-  <a href="https://upandclear.org/2015/08/23/two-factor-auth-list/"><b>Two Factor Auth list</b></a><br/>
-  <sub>23 août 2015</sub>
+  <a href="https://upandclear.org/2017/05/03/polo-closed-beta-gestionnaire-de-fichiers-nouvelle-generation/"><img align="left" src="https://upandclear.org/wp-content/uploads/2017/05/une-3724-300x300.jpg" width="120" alt="Polo (closed Beta) : gestionnaire de fichiers nouvelle génération" /></a>
+  <a href="https://upandclear.org/2017/05/03/polo-closed-beta-gestionnaire-de-fichiers-nouvelle-generation/"><b>Polo (closed Beta) : gestionnaire de fichiers nouvelle génération</b></a><br/>
+  <sub>3 mai 2017</sub>
 </p>
 <br clear="left"/>
 <!-- BLOG:END -->
@@ -57,8 +57,14 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 <!-- REPOS:START -->
 ### Dernières mises à jour
 
-- ★ 183 · [**Dockge-Enhanced**](https://github.com/Aerya/Dockge-Enhanced)
-  Fork de Dockge qui ajoute surveillance d'images, scans Trivy, sauvegardes Restic et suivi des ressources Docker. Pensé pour centraliser la maintenance d'un homelab.
+- ★ 1 · [**Shield-Controller**](https://github.com/Aerya/Shield-Controller)
+  Shield Controller permet de gérer votre NVIDIA Shield / Android TV depuis un navigateur, offrant des fonctionnalités telles que le contrôle à distance, la gestion des applications et des informations système détaillées.
+
+- [**AdGuardFilters-pour-iOS**](https://github.com/Aerya/AdGuardFilters-pour-iOS)
+  Filtres AdGuard optimisés pour iOS, destinés à renforcer le blocage sur mobile. Le dépôt sert de source maintenue pour appliquer ces règles facilement.
+
+- [**scrob-arvio**](https://github.com/Aerya/scrob-arvio)
+  Ce fork de Scrob ajoute l'historique Bingebase automatique, le suivi des envois, les mises à jour officielles automatiques et la migration des anciennes installations. ARVIO est maintenant intégré à Scrob officiel.
 
 - ★ 45 · [**tracker-dashboard**](https://github.com/Tracker-Dashboard/tracker-dashboard)
   Tableau de bord qui regroupe les statistiques importantes de trackers au même endroit. Il évite d'ouvrir chaque service séparément pour suivre l'activité.
@@ -66,8 +72,22 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 - ★ 8 · [**Ether-Remix**](https://github.com/Remix-Media/Ether-Remix)
   Ether-Remix est un serveur multimédia à la demande basé sur Ether, enrichi d'un catalogue français, de bibliothèques personnalisées et du streaming musical. Il agrège vos sources distantes et fichiers locaux pour une lecture fluide dans vos applications habituelles.
 
-- [**AdGuardFilters-pour-iOS**](https://github.com/Aerya/AdGuardFilters-pour-iOS)
-  Filtres AdGuard optimisés pour iOS, destinés à renforcer le blocage sur mobile. Le dépôt sert de source maintenue pour appliquer ces règles facilement.
+- ★ 183 · [**Dockge-Enhanced**](https://github.com/Aerya/Dockge-Enhanced)
+  Fork de Dockge qui ajoute surveillance d'images, scans Trivy, sauvegardes Restic et suivi des ressources Docker. Pensé pour centraliser la maintenance d'un homelab.
+
+- ★ 1 · [**Docker-MOHAA-server**](https://github.com/Aerya/Docker-MOHAA-server)
+  Ce dépôt fournit une image Docker pour un serveur Medal of Honor: Allied Assault — Reborn 1.12, optimisée pour l'architecture AMD64 et incluant une configuration persistante et la gestion des mods.
+
+- ★ 10 · [**Stremio-Stack**](https://github.com/Aerya/Stremio-Stack)
+  Ce dépôt archivé propose une stack Stremio auto-hébergée pour du contenu multimédia, avec des images Docker multi-architectures et des mises à jour automatisées. Il requiert des connaissances Linux, Docker, un nom de domaine et des clés API pour la configuration.
+
+---
+
+<details>
+<summary>Autres repos</summary>
+
+- [**Stremosaic**](https://github.com/Aerya/Stremosaic)
+  Stremosaic est un outil archivé qui permettait de construire des catalogues Stremio à partir de multiples sources comme TMDB, AniList, et Bingebase. Il offrait une interface web en français et des fonctionnalités de sécurité pour la gestion des configurations.
 
 - ★ 1 · [**PornScout**](https://github.com/Aerya/PornScout)
   PornScout est un userscript pour Tampermonkey/Violentmonkey qui compare les releases torrent, recherche de meilleures versions sur divers trackers et les envoie vers des clients BitTorrent configurés. Il supporte plusieurs trackers et clients, avec des options de configuration avancées pour la qualité et l'envoi.
@@ -80,14 +100,6 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 
 - ★ 1 · [**MiniVid**](https://github.com/Aerya/MiniVid)
   Application pour indexer, lire, taguer et mettre en favoris des vidéos locales. Elle vise une gestion simple d'une bibliothèque vidéo personnelle.
-
----
-
-<details>
-<summary>Autres repos</summary>
-
-- ★ 1 · [**Shield-Controller**](https://github.com/Aerya/Shield-Controller)
-  Shield Controller permet de gérer votre NVIDIA Shield / Android TV depuis un navigateur, offrant des fonctionnalités telles que le contrôle à distance, la gestion des applications et des informations système détaillées.
 
 - ★ 17 · [**Gluetun-Companion**](https://github.com/Aerya/Gluetun-Companion)
   Gluetun Companion est une interface web en Python pour gérer le container VPN Gluetun, offrant des benchmarks, une sélection automatique de serveurs, la gestion des containers dépendants et des notifications. Il est compatible avec WireGuard et OpenVPN, et supporte plusieurs fournisseurs VPN comme AirVPN et ProtonVPN.
@@ -116,9 +128,6 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 - [**remix-docker-mirror**](https://github.com/Aerya/remix-docker-mirror)
   Ce dépôt maintient un miroir des images Docker de Remix pour assurer la compatibilité avec les installations existantes. Il synchronise les versions `latest` et courante vers un autre registre sans reconstruire les images.
 
-- [**scrob-arvio**](https://github.com/Aerya/scrob-arvio)
-  Ce fork de Scrob ajoute l'historique Bingebase automatique, le suivi des envois, les mises à jour officielles automatiques et la migration des anciennes installations. ARVIO est maintenant intégré à Scrob officiel.
-
 - [**Planet-Warez-Markdown-menu**](https://github.com/Aerya/Planet-Warez-Markdown-menu)
   Ce script JavaScript ajoute une barre d'outils Markdown avec prévisualisation en direct aux zones de texte, notamment pour Planet-Warez, et s'installe facilement via des gestionnaires de scripts.
 
@@ -140,9 +149,6 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 - [**github-discord-notifier**](https://github.com/Aerya/github-discord-notifier)
   Ce projet Python, "github-discord-notifier", permet d'envoyer des notifications d'événements GitHub vers Discord via des webhooks, avec une interface web pour la configuration. Il assure la sécurité des communications et des données sensibles.
 
-- [**Stremosaic**](https://github.com/Aerya/Stremosaic)
-  Stremosaic est un addon Stremio qui permet de créer des catalogues personnalisés à partir de multiples sources comme TMDB, AniList, et Bingebase. Il offre une interface web en français et des fonctionnalités de sécurité robustes pour protéger les configurations et les données.
-
 - [**yggtorrent-bulk-downloader**](https://github.com/Aerya/yggtorrent-bulk-downloader)
   UserScript pour télécharger les .torrent d'une page
 
@@ -152,23 +158,14 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 - [**monitorss-delivery-watchdog**](https://github.com/Aerya/monitorss-delivery-watchdog)
   Ce service Python, MonitoRSS Delivery Watchdog, reprend les livraisons Discord bloquées de MonitoRSS en réessayant les envois échoués. Il gère les articles indisponibles ou en attente prolongée pour assurer la livraison.
 
-- ★ 10 · [**Stremio-Stack**](https://github.com/Aerya/Stremio-Stack)
-  [Non maintenu] Projet public GitHub dans le cadre de mes outils et expérimentations personnelles.
-
 - [**Recpitulatif-Discord-post-installation-pour-SSDv2**](https://github.com/Aerya/Recpitulatif-Discord-post-installation-pour-SSDv2)
   Projet public GitHub maintenu dans le cadre de mes outils et expérimentations personnelles.
 
 - ★ 4 · [**LaCaleNormale**](https://github.com/Aerya/LaCaleNormale)
   Menus "normaux" pour LaCale
 
-- ★ 1 · [**Docker-MOHAA-server**](https://github.com/Aerya/Docker-MOHAA-server)
-  Docker MOHAA server including volume to add contents
-
 - ★ 2 · [**BitTorrent-trackers-minimal-rules**](https://github.com/Aerya/BitTorrent-trackers-minimal-rules)
   Minimal ratio/seedtime rules for some P2P trackers
-
-- ★ 1 · [**0xConstant1-stremio-addon-manager**](https://github.com/Aerya/0xConstant1-stremio-addon-manager)
-  Projet public GitHub maintenu dans le cadre de mes outils et expérimentations personnelles.
 
 - [**Stremio-French-Stream-Docker**](https://github.com/Aerya/Stremio-French-Stream-Docker)
   Packaging Docker autour de Stremio French Stream pour simplifier son déploiement. Le dépôt sert à lancer le service dans un environnement conteneurisé.
