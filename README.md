@@ -45,9 +45,9 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 #### Au hasard du blog
 
 <p>
-  <a href="https://upandclear.org/2015/09/17/automatisation-du-dl-via-rss-sur-rutorrent/"><img align="left" src="https://upandclear.org/wp-content/uploads/2015/09/une-3388-300x300.jpg" width="120" alt="Automatisation du DL via RSS sur ruTorrent" /></a>
-  <a href="https://upandclear.org/2015/09/17/automatisation-du-dl-via-rss-sur-rutorrent/"><b>Automatisation du DL via RSS sur ruTorrent</b></a><br/>
-  <sub>17 sep 2015</sub>
+  <a href="https://upandclear.org/2021/09/03/plex-web-telecharger-un-contenu-sans-en-avoir-le-droit/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/11/upandclear-generique-300x300.jpg" width="120" alt="Plex Web : télécharger un contenu sans en avoir le droit" /></a>
+  <a href="https://upandclear.org/2021/09/03/plex-web-telecharger-un-contenu-sans-en-avoir-le-droit/"><b>Plex Web : télécharger un contenu sans en avoir le droit</b></a><br/>
+  <sub>3 sep 2021</sub>
 </p>
 <br clear="left"/>
 <!-- BLOG:END -->
@@ -57,14 +57,20 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 <!-- REPOS:START -->
 ### Dernières mises à jour
 
-- [**scrobr**](https://github.com/Aerya/scrobr)
-  Portage iOS de Scrobr, client Scrob pour iPhone et iPad. Fournit une IPA installable avec AltStore, SideStore ou Sideloadly, une interface française et les demandes de films et séries via Scrob.
-
 - ★ 184 · [**Dockge-Enhanced**](https://github.com/Aerya/Dockge-Enhanced)
   Fork de Dockge qui ajoute surveillance d'images, scans Trivy, sauvegardes Restic et suivi des ressources Docker. Pensé pour centraliser la maintenance d'un homelab.
 
+- ★ 1 · [**scrobr**](https://github.com/Aerya/scrobr)
+  Portage iOS de Scrobr, client Scrob pour iPhone et iPad. Fournit une IPA installable avec AltStore, SideStore ou Sideloadly, une interface française et les demandes de films et séries via Scrob.
+
+- ★ 5 · [**Stremio-Seerr-Catalog**](https://github.com/Aerya/Stremio-Seerr-Catalog)
+  Addon Stremio qui expose les requêtes Over, Jelly ou Seerr sous forme de catalogues. Il fait le lien entre l'écosystème Seerr/Radarr/Sonarr et Stremio.
+
+- [**scrob-arvio**](https://github.com/Aerya/scrob-arvio)
+  Ce fork de Scrob ajoute la gestion des demandes Seerr pour films et séries, l'historique automatique et le suivi des envois vers Bingebase, ainsi que des mises à jour automatiques et une migration des anciennes installations.
+
 - ★ 1 · [**Shield-Controller**](https://github.com/Aerya/Shield-Controller)
-  Shield Controller permet de gérer votre NVIDIA Shield / Android TV depuis un navigateur, avec des fonctionnalités de contrôle à distance, d'installation d'APK, de gestion d'applications et d'informations système détaillées. Il inclut également des outils d'optimisation et de diagnostic.
+  Shield Controller permet de gérer votre NVIDIA Shield / Android TV depuis un navigateur, offrant des fonctionnalités comme le contrôle à distance, l'installation d'APK, la gestion des applications et l'exploration de fichiers. Il inclut également des outils de diagnostic et de sécurité, avec une interface auto-hébergeable via Docker.
 
 - ★ 9 · [**Ether-Remix**](https://github.com/Remix-Media/Ether-Remix)
   Ether-Remix est un serveur multimédia à la demande basé sur Ether, enrichi d'un catalogue français, de bibliothèques personnalisées et du streaming musical. Il agrège vos sources distantes et fichiers locaux pour une lecture fluide dans vos applications habituelles.
@@ -72,22 +78,19 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 - [**AdGuardFilters-pour-iOS**](https://github.com/Aerya/AdGuardFilters-pour-iOS)
   Filtres AdGuard optimisés pour iOS, destinés à renforcer le blocage sur mobile. Le dépôt sert de source maintenue pour appliquer ces règles facilement.
 
-- [**scrob-arvio**](https://github.com/Aerya/scrob-arvio)
-  Ce fork de Scrob ajoute l'historique Bingebase automatique, le suivi des envois, les mises à jour officielles automatiques et la migration des anciennes installations. ARVIO est maintenant intégré à Scrob officiel.
-
 - ★ 45 · [**tracker-dashboard**](https://github.com/Tracker-Dashboard/tracker-dashboard)
   Tableau de bord qui regroupe les statistiques importantes de trackers au même endroit. Il évite d'ouvrir chaque service séparément pour suivre l'activité.
+
+---
+
+<details>
+<summary>Autres repos</summary>
 
 - ★ 1 · [**Docker-MOHAA-server**](https://github.com/Aerya/Docker-MOHAA-server)
   Ce dépôt fournit une image Docker pour un serveur Medal of Honor: Allied Assault — Reborn 1.12, optimisée pour l'architecture AMD64 et incluant une configuration persistante et la gestion des mods.
 
 - ★ 10 · [**Stremio-Stack**](https://github.com/Aerya/Stremio-Stack)
   Ce dépôt archivé propose une stack Stremio auto-hébergée pour du contenu multimédia, avec des images Docker multi-architectures et des mises à jour automatisées. Il requiert des connaissances Linux, Docker, un nom de domaine et des clés API pour la configuration.
-
----
-
-<details>
-<summary>Autres repos</summary>
 
 - [**Stremosaic**](https://github.com/Aerya/Stremosaic)
   Stremosaic est un outil archivé qui permettait de construire des catalogues Stremio à partir de multiples sources comme TMDB, AniList, et Bingebase. Il offrait une interface web en français et des fonctionnalités de sécurité pour la gestion des configurations.
@@ -136,9 +139,6 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 
 - [**npm-to-npg**](https://github.com/Aerya/npm-to-npg)
   Ce script Python interactif migre les hôtes de Nginx Proxy Manager vers Nginx Proxy Guard, en supportant le français et l'anglais. Il gère les certificats et les configurations de base, mais ignore les configurations avancées.
-
-- ★ 5 · [**Stremio-Seerr-Catalog**](https://github.com/Aerya/Stremio-Seerr-Catalog)
-  Addon Stremio qui expose les requêtes Over, Jelly ou Seerr sous forme de catalogues. Il fait le lien entre l'écosystème Seerr/Radarr/Sonarr et Stremio.
 
 - [**davos**](https://github.com/Aerya/davos)
   Davos est un outil d'automatisation des téléchargements FTP avec une interface web pour Linux. Il permet de configurer des flux de fichiers, de gérer des plannings de téléchargement et d'envoyer des notifications.
