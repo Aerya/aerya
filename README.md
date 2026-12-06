@@ -45,9 +45,9 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 #### Au hasard du blog
 
 <p>
-  <a href="https://upandclear.org/2017/05/03/polo-closed-beta-gestionnaire-de-fichiers-nouvelle-generation/"><img align="left" src="https://upandclear.org/wp-content/uploads/2017/05/une-3724-300x300.jpg" width="120" alt="Polo (closed Beta) : gestionnaire de fichiers nouvelle génération" /></a>
-  <a href="https://upandclear.org/2017/05/03/polo-closed-beta-gestionnaire-de-fichiers-nouvelle-generation/"><b>Polo (closed Beta) : gestionnaire de fichiers nouvelle génération</b></a><br/>
-  <sub>3 mai 2017</sub>
+  <a href="https://upandclear.org/2015/09/17/automatisation-du-dl-via-rss-sur-rutorrent/"><img align="left" src="https://upandclear.org/wp-content/uploads/2015/09/une-3388-300x300.jpg" width="120" alt="Automatisation du DL via RSS sur ruTorrent" /></a>
+  <a href="https://upandclear.org/2015/09/17/automatisation-du-dl-via-rss-sur-rutorrent/"><b>Automatisation du DL via RSS sur ruTorrent</b></a><br/>
+  <sub>17 sep 2015</sub>
 </p>
 <br clear="left"/>
 <!-- BLOG:END -->
@@ -57,8 +57,14 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 <!-- REPOS:START -->
 ### Dernières mises à jour
 
+- ★ 184 · [**Dockge-Enhanced**](https://github.com/Aerya/Dockge-Enhanced)
+  Fork de Dockge qui ajoute surveillance d'images, scans Trivy, sauvegardes Restic et suivi des ressources Docker. Pensé pour centraliser la maintenance d'un homelab.
+
 - ★ 1 · [**Shield-Controller**](https://github.com/Aerya/Shield-Controller)
-  Shield Controller permet de gérer votre NVIDIA Shield / Android TV depuis un navigateur, offrant des fonctionnalités telles que le contrôle à distance, la gestion des applications et des informations système détaillées.
+  Shield Controller permet de gérer votre NVIDIA Shield / Android TV depuis un navigateur, avec des fonctionnalités de contrôle à distance, d'installation d'APK, de gestion d'applications et d'informations système détaillées. Il inclut également des outils d'optimisation et de diagnostic.
+
+- ★ 9 · [**Ether-Remix**](https://github.com/Remix-Media/Ether-Remix)
+  Ether-Remix est un serveur multimédia à la demande basé sur Ether, enrichi d'un catalogue français, de bibliothèques personnalisées et du streaming musical. Il agrège vos sources distantes et fichiers locaux pour une lecture fluide dans vos applications habituelles.
 
 - [**AdGuardFilters-pour-iOS**](https://github.com/Aerya/AdGuardFilters-pour-iOS)
   Filtres AdGuard optimisés pour iOS, destinés à renforcer le blocage sur mobile. Le dépôt sert de source maintenue pour appliquer ces règles facilement.
@@ -68,12 +74,6 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 
 - ★ 45 · [**tracker-dashboard**](https://github.com/Tracker-Dashboard/tracker-dashboard)
   Tableau de bord qui regroupe les statistiques importantes de trackers au même endroit. Il évite d'ouvrir chaque service séparément pour suivre l'activité.
-
-- ★ 8 · [**Ether-Remix**](https://github.com/Remix-Media/Ether-Remix)
-  Ether-Remix est un serveur multimédia à la demande basé sur Ether, enrichi d'un catalogue français, de bibliothèques personnalisées et du streaming musical. Il agrège vos sources distantes et fichiers locaux pour une lecture fluide dans vos applications habituelles.
-
-- ★ 183 · [**Dockge-Enhanced**](https://github.com/Aerya/Dockge-Enhanced)
-  Fork de Dockge qui ajoute surveillance d'images, scans Trivy, sauvegardes Restic et suivi des ressources Docker. Pensé pour centraliser la maintenance d'un homelab.
 
 - ★ 1 · [**Docker-MOHAA-server**](https://github.com/Aerya/Docker-MOHAA-server)
   Ce dépôt fournit une image Docker pour un serveur Medal of Honor: Allied Assault — Reborn 1.12, optimisée pour l'architecture AMD64 et incluant une configuration persistante et la gestion des mods.
