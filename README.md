@@ -14,6 +14,13 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 #### Les derniers
 
 <p>
+  <a href="https://upandclear.org/2026/12/06/scrobr-sur-ios-suivi-des-films-et-series-demandes-seerr-et-seerrcatalog/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/12/scrob-ios-entete-300x300.png" width="72" alt="Scrobr sur iOS : suivi des films et séries, demandes Seerr et SeerrCatalog" /></a>
+  <a href="https://upandclear.org/2026/12/06/scrobr-sur-ios-suivi-des-films-et-series-demandes-seerr-et-seerrcatalog/"><b>Scrobr sur iOS : suivi des films et séries, demandes Seerr et SeerrCatalog</b></a><br/>
+  <sub>6 déc 2026</sub>
+</p>
+<br clear="left"/>
+
+<p>
   <a href="https://upandclear.org/2026/12/02/hydranos-race-hoard-vpn-proxies-client-bittorrent/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/12/hydranos-tuto-entete-300x300.png" width="72" alt="Hydranos : Race, Hoard, VPN et proxies dans un même client BitTorrent" /></a>
   <a href="https://upandclear.org/2026/12/02/hydranos-race-hoard-vpn-proxies-client-bittorrent/"><b>Hydranos : Race, Hoard, VPN et proxies dans un même client BitTorrent</b></a><br/>
   <sub>2 déc 2026</sub>
@@ -34,20 +41,13 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 </p>
 <br clear="left"/>
 
-<p>
-  <a href="https://upandclear.org/2026/11/19/mediatracker-suivi-de-films-et-series-telechargement-ddl-via-alldebrid-aria2-et-ruche-dans-une-seule-app/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/11/mediatracker-une-300x300.png" width="72" alt="MediaTracker : suivi de films et séries, téléchargement (DDL via AllDebrid/aria2) et « ruche » dans une seule app" /></a>
-  <a href="https://upandclear.org/2026/11/19/mediatracker-suivi-de-films-et-series-telechargement-ddl-via-alldebrid-aria2-et-ruche-dans-une-seule-app/"><b>MediaTracker : suivi de films et séries, téléchargement (DDL via AllDebrid/aria2) et « ruche » dans une seule app</b></a><br/>
-  <sub>19 nov 2026</sub>
-</p>
-<br clear="left"/>
-
 
 #### Au hasard du blog
 
 <p>
-  <a href="https://upandclear.org/2021/09/03/plex-web-telecharger-un-contenu-sans-en-avoir-le-droit/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/11/upandclear-generique-300x300.jpg" width="120" alt="Plex Web : télécharger un contenu sans en avoir le droit" /></a>
-  <a href="https://upandclear.org/2021/09/03/plex-web-telecharger-un-contenu-sans-en-avoir-le-droit/"><b>Plex Web : télécharger un contenu sans en avoir le droit</b></a><br/>
-  <sub>3 sep 2021</sub>
+  <a href="https://upandclear.org/2017/04/12/backintime-backup-linux-chiffre-ou-non-localssh-avec-gui/"><img align="left" src="https://upandclear.org/wp-content/uploads/2017/04/une-3720-300x300.jpg" width="120" alt="Backintime : backup Linux chiffré ou non, local/SSH, avec GUI" /></a>
+  <a href="https://upandclear.org/2017/04/12/backintime-backup-linux-chiffre-ou-non-localssh-avec-gui/"><b>Backintime : backup Linux chiffré ou non, local/SSH, avec GUI</b></a><br/>
+  <sub>12 avr 2017</sub>
 </p>
 <br clear="left"/>
 <!-- BLOG:END -->
@@ -57,26 +57,26 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 <!-- REPOS:START -->
 ### Dernières mises à jour
 
+- ★ 9 · [**Ether-Remix**](https://github.com/Remix-Media/Ether-Remix)
+  Ether-Remix est un serveur multimédia à la demande basé sur Ether, enrichi d'un catalogue français, de bibliothèques personnalisées et du streaming musical. Il agrège vos sources distantes et fichiers locaux pour une lecture fluide dans vos applications habituelles.
+
 - ★ 184 · [**Dockge-Enhanced**](https://github.com/Aerya/Dockge-Enhanced)
   Fork de Dockge qui ajoute surveillance d'images, scans Trivy, sauvegardes Restic et suivi des ressources Docker. Pensé pour centraliser la maintenance d'un homelab.
+
+- [**AdGuardFilters-pour-iOS**](https://github.com/Aerya/AdGuardFilters-pour-iOS)
+  Filtres AdGuard optimisés pour iOS, destinés à renforcer le blocage sur mobile. Le dépôt sert de source maintenue pour appliquer ces règles facilement.
 
 - ★ 1 · [**scrobr**](https://github.com/Aerya/scrobr)
   Portage iOS de Scrobr, client Scrob pour iPhone et iPad. Fournit une IPA installable avec AltStore, SideStore ou Sideloadly, une interface française et les demandes de films et séries via Scrob.
 
+- [**scrob-arvio**](https://github.com/Aerya/scrob-arvio)
+  Ce fork de Scrob ajoute l'intégration directe avec SeerrCatalog pour Stremio/Ether-Remix, des demandes via Seerr, l'historique automatique et le suivi des envois à Bingebase. Il gère également les mises à jour automatiques et la migration des anciennes installations.
+
 - ★ 5 · [**Stremio-Seerr-Catalog**](https://github.com/Aerya/Stremio-Seerr-Catalog)
   Addon Stremio qui expose les requêtes Over, Jelly ou Seerr sous forme de catalogues. Il fait le lien entre l'écosystème Seerr/Radarr/Sonarr et Stremio.
 
-- [**scrob-arvio**](https://github.com/Aerya/scrob-arvio)
-  Ce fork de Scrob ajoute la gestion des demandes Seerr pour films et séries, l'historique automatique et le suivi des envois vers Bingebase, ainsi que des mises à jour automatiques et une migration des anciennes installations.
-
 - ★ 1 · [**Shield-Controller**](https://github.com/Aerya/Shield-Controller)
   Shield Controller permet de gérer votre NVIDIA Shield / Android TV depuis un navigateur, offrant des fonctionnalités comme le contrôle à distance, l'installation d'APK, la gestion des applications et l'exploration de fichiers. Il inclut également des outils de diagnostic et de sécurité, avec une interface auto-hébergeable via Docker.
-
-- ★ 9 · [**Ether-Remix**](https://github.com/Remix-Media/Ether-Remix)
-  Ether-Remix est un serveur multimédia à la demande basé sur Ether, enrichi d'un catalogue français, de bibliothèques personnalisées et du streaming musical. Il agrège vos sources distantes et fichiers locaux pour une lecture fluide dans vos applications habituelles.
-
-- [**AdGuardFilters-pour-iOS**](https://github.com/Aerya/AdGuardFilters-pour-iOS)
-  Filtres AdGuard optimisés pour iOS, destinés à renforcer le blocage sur mobile. Le dépôt sert de source maintenue pour appliquer ces règles facilement.
 
 - ★ 45 · [**tracker-dashboard**](https://github.com/Tracker-Dashboard/tracker-dashboard)
   Tableau de bord qui regroupe les statistiques importantes de trackers au même endroit. Il évite d'ouvrir chaque service séparément pour suivre l'activité.
