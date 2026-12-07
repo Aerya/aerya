@@ -45,9 +45,9 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 #### Au hasard du blog
 
 <p>
-  <a href="https://upandclear.org/2017/04/12/backintime-backup-linux-chiffre-ou-non-localssh-avec-gui/"><img align="left" src="https://upandclear.org/wp-content/uploads/2017/04/une-3720-300x300.jpg" width="120" alt="Backintime : backup Linux chiffré ou non, local/SSH, avec GUI" /></a>
-  <a href="https://upandclear.org/2017/04/12/backintime-backup-linux-chiffre-ou-non-localssh-avec-gui/"><b>Backintime : backup Linux chiffré ou non, local/SSH, avec GUI</b></a><br/>
-  <sub>12 avr 2017</sub>
+  <a href="https://upandclear.org/2021/12/27/coque-etanche-lanhiem-pour-galaxy-note-9/"><img align="left" src="https://upandclear.org/wp-content/uploads/2021/12/une-3939-300x300.jpg" width="120" alt="Coque étanche Lanhiem pour Galaxy Note 9" /></a>
+  <a href="https://upandclear.org/2021/12/27/coque-etanche-lanhiem-pour-galaxy-note-9/"><b>Coque étanche Lanhiem pour Galaxy Note 9</b></a><br/>
+  <sub>27 déc 2021</sub>
 </p>
 <br clear="left"/>
 <!-- BLOG:END -->
