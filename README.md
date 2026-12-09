@@ -14,6 +14,13 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 #### Les derniers
 
 <p>
+  <a href="https://upandclear.org/2026/12/09/naviamp-ma-musique-remix-media-sur-android-tv/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/12/naviamp-entete-300x300.webp" width="72" alt="Naviamp : ma musique Remix Media sur AndroidTV (compatbile Navidrome, Subsonic, Jellyfin etc)" /></a>
+  <a href="https://upandclear.org/2026/12/09/naviamp-ma-musique-remix-media-sur-android-tv/"><b>Naviamp : ma musique Remix Media sur AndroidTV (compatbile Navidrome, Subsonic, Jellyfin etc)</b></a><br/>
+  <sub>9 déc 2026</sub>
+</p>
+<br clear="left"/>
+
+<p>
   <a href="https://upandclear.org/2026/12/06/scrobr-sur-ios-suivi-des-films-et-series-demandes-seerr-et-seerrcatalog/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/12/scrob-ios-entete-300x300.png" width="72" alt="Scrobr sur iOS : suivi des films et séries, demandes Seerr et SeerrCatalog" /></a>
   <a href="https://upandclear.org/2026/12/06/scrobr-sur-ios-suivi-des-films-et-series-demandes-seerr-et-seerrcatalog/"><b>Scrobr sur iOS : suivi des films et séries, demandes Seerr et SeerrCatalog</b></a><br/>
   <sub>6 déc 2026</sub>
@@ -34,20 +41,13 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 </p>
 <br clear="left"/>
 
-<p>
-  <a href="https://upandclear.org/2026/11/24/rolling-release-et-ia-mon-garuda-serait-il-plus-sur-que-mes-serveurs-debian/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/11/garuda-rolling-release-une-300x300.png" width="72" alt="Rolling release et IA : mon Garuda serait-il plus sûr que mes serveurs Debian ?" /></a>
-  <a href="https://upandclear.org/2026/11/24/rolling-release-et-ia-mon-garuda-serait-il-plus-sur-que-mes-serveurs-debian/"><b>Rolling release et IA : mon Garuda serait-il plus sûr que mes serveurs Debian ?</b></a><br/>
-  <sub>24 nov 2026</sub>
-</p>
-<br clear="left"/>
-
 
 #### Au hasard du blog
 
 <p>
-  <a href="https://upandclear.org/2017/03/01/myzombieculture-com-pour-les-amateurs-du-genre-et-les-curieux/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/11/upandclear-generique-300x300.jpg" width="120" alt="MyZombieCulture.com : pour les amateurs du genre et les curieux" /></a>
-  <a href="https://upandclear.org/2017/03/01/myzombieculture-com-pour-les-amateurs-du-genre-et-les-curieux/"><b>MyZombieCulture.com : pour les amateurs du genre et les curieux</b></a><br/>
-  <sub>1 mar 2017</sub>
+  <a href="https://upandclear.org/2026/06/30/up-clear-again/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/11/upandclear-generique-300x300.jpg" width="120" alt="Up &amp; Clear again!" /></a>
+  <a href="https://upandclear.org/2026/06/30/up-clear-again/"><b>Up &amp; Clear again!</b></a><br/>
+  <sub>30 jun 2026</sub>
 </p>
 <br clear="left"/>
 <!-- BLOG:END -->
@@ -60,14 +60,14 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 - [**AdGuardFilters-pour-iOS**](https://github.com/Aerya/AdGuardFilters-pour-iOS)
   Filtres AdGuard optimisés pour iOS, destinés à renforcer le blocage sur mobile. Le dépôt sert de source maintenue pour appliquer ces règles facilement.
 
+- ★ 187 · [**Dockge-Enhanced**](https://github.com/Aerya/Dockge-Enhanced)
+  Fork de Dockge qui ajoute surveillance d'images, scans Trivy, sauvegardes Restic et suivi des ressources Docker. Pensé pour centraliser la maintenance d'un homelab.
+
 - ★ 9 · [**Ether-Remix**](https://github.com/Remix-Media/Ether-Remix)
   Ether-Remix est un serveur multimédia à la demande basé sur Ether, enrichi d'un catalogue français, de bibliothèques personnalisées et du streaming musical. Il agrège vos sources distantes et fichiers locaux pour une lecture fluide dans vos applications habituelles.
 
 - ★ 1 · [**Shield-Controller**](https://github.com/Aerya/Shield-Controller)
   Shield Controller permet de gérer votre NVIDIA Shield / Android TV depuis un navigateur, avec des fonctionnalités de contrôle à distance, d'installation d'APK, de gestion d'applications et de diagnostic système.
-
-- ★ 186 · [**Dockge-Enhanced**](https://github.com/Aerya/Dockge-Enhanced)
-  Fork de Dockge qui ajoute surveillance d'images, scans Trivy, sauvegardes Restic et suivi des ressources Docker. Pensé pour centraliser la maintenance d'un homelab.
 
 - ★ 1 · [**scrobr**](https://github.com/Aerya/scrobr)
   Portage iOS de Scrobr, client Scrob pour iPhone et iPad. Fournit une IPA installable avec AltStore, SideStore ou Sideloadly, une interface française et les demandes de films et séries via Scrob.
