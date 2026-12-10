@@ -45,9 +45,9 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 #### Au hasard du blog
 
 <p>
-  <a href="https://upandclear.org/2026/06/30/up-clear-again/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/11/upandclear-generique-300x300.jpg" width="120" alt="Up &amp; Clear again!" /></a>
-  <a href="https://upandclear.org/2026/06/30/up-clear-again/"><b>Up &amp; Clear again!</b></a><br/>
-  <sub>30 jun 2026</sub>
+  <a href="https://upandclear.org/2015/12/02/lexpress-jutilise-tor-bitcoin-et-le-chiffrement-et-non-cryptage-mais-ne-suis-pas-terroriste-navre/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/11/upandclear-generique-300x300.jpg" width="120" alt="@LEXPRESS : j’utilise Tor, BitCoin et le chiffrement (et non cryptage) mais ne suis pas terroriste. Navré." /></a>
+  <a href="https://upandclear.org/2015/12/02/lexpress-jutilise-tor-bitcoin-et-le-chiffrement-et-non-cryptage-mais-ne-suis-pas-terroriste-navre/"><b>@LEXPRESS : j’utilise Tor, BitCoin et le chiffrement (et non cryptage) mais ne suis pas terroriste. Navré.</b></a><br/>
+  <sub>2 déc 2015</sub>
 </p>
 <br clear="left"/>
 <!-- BLOG:END -->
@@ -60,17 +60,31 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 - [**AdGuardFilters-pour-iOS**](https://github.com/Aerya/AdGuardFilters-pour-iOS)
   Filtres AdGuard optimisés pour iOS, destinés à renforcer le blocage sur mobile. Le dépôt sert de source maintenue pour appliquer ces règles facilement.
 
-- ★ 187 · [**Dockge-Enhanced**](https://github.com/Aerya/Dockge-Enhanced)
-  Fork de Dockge qui ajoute surveillance d'images, scans Trivy, sauvegardes Restic et suivi des ressources Docker. Pensé pour centraliser la maintenance d'un homelab.
+- [**scrob-arvio**](https://github.com/Aerya/scrob-arvio)
+  Ce fork de Scrob ajoute l'intégration directe avec SeerrCatalog pour Stremio/Ether-Remix, des demandes via Seerr, l'historique automatique et le suivi des envois à Bingebase. Il gère également les mises à jour automatiques et la migration des anciennes installations.
+
+- [**github-discord-notifier**](https://github.com/Aerya/github-discord-notifier)
+  Ce projet Python permet d'envoyer des notifications GitHub vers Discord via des webhooks, avec une interface web pour la configuration et une sécurité renforcée. Il gère divers événements comme les issues, les pull requests et les actions GitHub.
 
 - ★ 9 · [**Ether-Remix**](https://github.com/Remix-Media/Ether-Remix)
   Ether-Remix est un serveur multimédia à la demande basé sur Ether, enrichi d'un catalogue français, de bibliothèques personnalisées et du streaming musical. Il agrège vos sources distantes et fichiers locaux pour une lecture fluide dans vos applications habituelles.
 
 - ★ 1 · [**Shield-Controller**](https://github.com/Aerya/Shield-Controller)
-  Shield Controller permet de gérer votre NVIDIA Shield / Android TV depuis un navigateur, avec des fonctionnalités de contrôle à distance, d'installation d'APK, de gestion d'applications et de diagnostic système.
+  Shield Controller permet de gérer un NVIDIA Shield / Android TV depuis un navigateur, offrant des fonctionnalités telles que le contrôle à distance, l'installation d'APK, la gestion des applications et l'accès aux informations système. Il inclut également un explorateur de fichiers, un terminal ADB et des options d'optimisation.
 
 - ★ 1 · [**scrobr**](https://github.com/Aerya/scrobr)
   Portage iOS de Scrobr, client Scrob pour iPhone et iPad. Fournit une IPA installable avec AltStore, SideStore ou Sideloadly, une interface française et les demandes de films et séries via Scrob.
+
+- ★ 8 · [**PowerWatch**](https://github.com/Aerya/PowerWatch)
+  Surveille la consommation électrique de vos machines et centralise les relevés dans une interface simple.
+
+- ★ 187 · [**Dockge-Enhanced**](https://github.com/Aerya/Dockge-Enhanced)
+  Fork de Dockge qui ajoute surveillance d'images, scans Trivy, sauvegardes Restic et suivi des ressources Docker. Pensé pour centraliser la maintenance d'un homelab.
+
+---
+
+<details>
+<summary>Autres repos</summary>
 
 - ★ 45 · [**tracker-dashboard**](https://github.com/Tracker-Dashboard/tracker-dashboard)
   Tableau de bord qui regroupe les statistiques importantes de trackers au même endroit. Il évite d'ouvrir chaque service séparément pour suivre l'activité.
@@ -80,14 +94,6 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 
 - ★ 5 · [**stremio-rss-catalog**](https://github.com/Aerya/stremio-rss-catalog)
   Addon Stremio qui génère des catalogues depuis des flux RSS, Prowlarr ou NZBHydra2. Il permet d'intégrer des sources personnalisées directement dans Stremio.
-
----
-
-<details>
-<summary>Autres repos</summary>
-
-- [**scrob-arvio**](https://github.com/Aerya/scrob-arvio)
-  Ce fork de Scrob ajoute l'intégration directe avec SeerrCatalog pour Stremio/Ether-Remix, des demandes via Seerr, l'historique automatique et le suivi des envois à Bingebase. Il gère également les mises à jour automatiques et la migration des anciennes installations.
 
 - ★ 5 · [**Stremio-Seerr-Catalog**](https://github.com/Aerya/Stremio-Seerr-Catalog)
   Addon Stremio qui expose les requêtes Over, Jelly ou Seerr sous forme de catalogues. Il fait le lien entre l'écosystème Seerr/Radarr/Sonarr et Stremio.
@@ -106,9 +112,6 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 
 - ★ 1 · [**ddns-updater-enhanced**](https://github.com/Aerya/ddns-updater-enhanced)
   Ce projet Go, DDNS Updater Enhanced, offre un outil de mise à jour DNS dynamique avec une interface web complète pour gérer les entrées. Il prend en charge plus de 50 fournisseurs DNS et permet la gestion via une API REST.
-
-- ★ 8 · [**PowerWatch**](https://github.com/Aerya/PowerWatch)
-  Surveille la consommation électrique de vos machines et centralise les relevés dans une interface simple.
 
 - ★ 1 · [**MiniVid**](https://github.com/Aerya/MiniVid)
   Application pour indexer, lire, taguer et mettre en favoris des vidéos locales. Elle vise une gestion simple d'une bibliothèque vidéo personnelle.
@@ -148,9 +151,6 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 
 - [**correzeboostemploi**](https://github.com/Aerya/correzeboostemploi)
   Ce projet Python surveille automatiquement les offres d'emploi sur correzeboostemploi.fr et envoie les nouvelles annonces sur Discord, avec des options de filtrage et de planification.
-
-- [**github-discord-notifier**](https://github.com/Aerya/github-discord-notifier)
-  Ce projet Python, "github-discord-notifier", permet d'envoyer des notifications d'événements GitHub vers Discord via des webhooks, avec une interface web pour la configuration. Il assure la sécurité des communications et des données sensibles.
 
 - [**yggtorrent-bulk-downloader**](https://github.com/Aerya/yggtorrent-bulk-downloader)
   UserScript pour télécharger les .torrent d'une page
