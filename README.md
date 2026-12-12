@@ -14,6 +14,13 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 #### Les derniers
 
 <p>
+  <a href="https://upandclear.org/2026/12/12/adguardhome-en-haute-disponibilite-bascule-actif-secours-avec-technitium-pour-la-resolution-dns-censure-limitee/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/12/adguard-technitium-entete-v2-300x300.png" width="72" alt="AdGuardHome en haute disponibilité (bascule actif/secours) avec Technitium pour la résolution DNS (censure limitée)" /></a>
+  <a href="https://upandclear.org/2026/12/12/adguardhome-en-haute-disponibilite-bascule-actif-secours-avec-technitium-pour-la-resolution-dns-censure-limitee/"><b>AdGuardHome en haute disponibilité (bascule actif/secours) avec Technitium pour la résolution DNS (censure limitée)</b></a><br/>
+  <sub>12 déc 2026</sub>
+</p>
+<br clear="left"/>
+
+<p>
   <a href="https://upandclear.org/2026/12/09/naviamp-ma-musique-remix-media-sur-android-tv/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/12/naviamp-entete-300x300.webp" width="72" alt="Naviamp : ma musique Remix Media sur AndroidTV (compatbile Navidrome, Subsonic, Jellyfin etc)" /></a>
   <a href="https://upandclear.org/2026/12/09/naviamp-ma-musique-remix-media-sur-android-tv/"><b>Naviamp : ma musique Remix Media sur AndroidTV (compatbile Navidrome, Subsonic, Jellyfin etc)</b></a><br/>
   <sub>9 déc 2026</sub>
@@ -34,20 +41,13 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 </p>
 <br clear="left"/>
 
-<p>
-  <a href="https://upandclear.org/2026/12/02/ether-remix-ma-mediatheque-mes-regles-ma-musique-quelques-semaines-apres/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/12/ether-remix-entete-300x300.jpg" width="72" alt="Ether-Remix : ma médiathèque, mes règles, ma musique – 28 jours plus tard" /></a>
-  <a href="https://upandclear.org/2026/12/02/ether-remix-ma-mediatheque-mes-regles-ma-musique-quelques-semaines-apres/"><b>Ether-Remix : ma médiathèque, mes règles, ma musique – 28 jours plus tard</b></a><br/>
-  <sub>2 déc 2026</sub>
-</p>
-<br clear="left"/>
-
 
 #### Au hasard du blog
 
 <p>
-  <a href="https://upandclear.org/2015/09/20/introduction-au-bitcoin/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/11/upandclear-generique-300x300.jpg" width="120" alt="Introduction au BitCoin" /></a>
-  <a href="https://upandclear.org/2015/09/20/introduction-au-bitcoin/"><b>Introduction au BitCoin</b></a><br/>
-  <sub>20 sep 2015</sub>
+  <a href="https://upandclear.org/2016/07/26/quiterss-rss-syncthing-rutorrent-summum-de-la-faineantise/"><img align="left" src="https://upandclear.org/wp-content/uploads/2016/07/une-3594-300x300.jpg" width="120" alt="QuiteRSS + RSS + SyncThing + ruTorrent : summum de la fainéantise" /></a>
+  <a href="https://upandclear.org/2016/07/26/quiterss-rss-syncthing-rutorrent-summum-de-la-faineantise/"><b>QuiteRSS + RSS + SyncThing + ruTorrent : summum de la fainéantise</b></a><br/>
+  <sub>26 juil 2016</sub>
 </p>
 <br clear="left"/>
 <!-- BLOG:END -->
@@ -63,14 +63,14 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 - ★ 188 · [**Dockge-Enhanced**](https://github.com/Aerya/Dockge-Enhanced)
   Fork de Dockge qui ajoute surveillance d'images, scans Trivy, sauvegardes Restic et suivi des ressources Docker. Pensé pour centraliser la maintenance d'un homelab.
 
+- ★ 9 · [**Ether-Remix**](https://github.com/Remix-Media/Ether-Remix)
+  Ether-Remix est un serveur multimédia à la demande basé sur Ether, enrichi d'un catalogue français, de bibliothèques personnalisées et du streaming musical. Il agrège vos sources distantes et fichiers locaux pour une lecture fluide dans vos applications habituelles.
+
 - [**scrob-arvio**](https://github.com/Aerya/scrob-arvio)
   Ce fork de Scrob ajoute l'intégration directe avec SeerrCatalog pour Stremio/Ether-Remix, des demandes via Seerr, l'historique automatique et le suivi des envois à Bingebase. Il gère également les mises à jour automatiques et la migration des anciennes installations.
 
 - [**github-discord-notifier**](https://github.com/Aerya/github-discord-notifier)
   Ce projet Python permet d'envoyer des notifications GitHub vers Discord via des webhooks, avec une interface web pour la configuration et une sécurité renforcée. Il gère divers événements comme les issues, les pull requests et les actions GitHub.
-
-- ★ 9 · [**Ether-Remix**](https://github.com/Remix-Media/Ether-Remix)
-  Ether-Remix est un serveur multimédia à la demande basé sur Ether, enrichi d'un catalogue français, de bibliothèques personnalisées et du streaming musical. Il agrège vos sources distantes et fichiers locaux pour une lecture fluide dans vos applications habituelles.
 
 - ★ 1 · [**Shield-Controller**](https://github.com/Aerya/Shield-Controller)
   Shield Controller permet de gérer un NVIDIA Shield / Android TV depuis un navigateur, offrant des fonctionnalités telles que le contrôle à distance, l'installation d'APK, la gestion des applications et l'accès aux informations système. Il inclut également un explorateur de fichiers, un terminal ADB et des options d'optimisation.
