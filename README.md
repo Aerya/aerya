@@ -45,9 +45,9 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 #### Au hasard du blog
 
 <p>
-  <a href="https://upandclear.org/2016/07/26/quiterss-rss-syncthing-rutorrent-summum-de-la-faineantise/"><img align="left" src="https://upandclear.org/wp-content/uploads/2016/07/une-3594-300x300.jpg" width="120" alt="QuiteRSS + RSS + SyncThing + ruTorrent : summum de la fainéantise" /></a>
-  <a href="https://upandclear.org/2016/07/26/quiterss-rss-syncthing-rutorrent-summum-de-la-faineantise/"><b>QuiteRSS + RSS + SyncThing + ruTorrent : summum de la fainéantise</b></a><br/>
-  <sub>26 juil 2016</sub>
+  <a href="https://upandclear.org/2016/02/04/script-python-pour-convertir-un-lien-magnet-en-torrent/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/11/upandclear-generique-300x300.jpg" width="120" alt="Script Python pour convertir un lien Magnet en .torrent" /></a>
+  <a href="https://upandclear.org/2016/02/04/script-python-pour-convertir-un-lien-magnet-en-torrent/"><b>Script Python pour convertir un lien Magnet en .torrent</b></a><br/>
+  <sub>4 fév 2016</sub>
 </p>
 <br clear="left"/>
 <!-- BLOG:END -->
@@ -60,11 +60,11 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 - [**AdGuardFilters-pour-iOS**](https://github.com/Aerya/AdGuardFilters-pour-iOS)
   Filtres AdGuard optimisés pour iOS, destinés à renforcer le blocage sur mobile. Le dépôt sert de source maintenue pour appliquer ces règles facilement.
 
-- ★ 188 · [**Dockge-Enhanced**](https://github.com/Aerya/Dockge-Enhanced)
-  Fork de Dockge qui ajoute surveillance d'images, scans Trivy, sauvegardes Restic et suivi des ressources Docker. Pensé pour centraliser la maintenance d'un homelab.
-
 - ★ 9 · [**Ether-Remix**](https://github.com/Remix-Media/Ether-Remix)
   Ether-Remix est un serveur multimédia à la demande basé sur Ether, enrichi d'un catalogue français, de bibliothèques personnalisées et du streaming musical. Il agrège vos sources distantes et fichiers locaux pour une lecture fluide dans vos applications habituelles.
+
+- ★ 188 · [**Dockge-Enhanced**](https://github.com/Aerya/Dockge-Enhanced)
+  Fork de Dockge qui ajoute surveillance d'images, scans Trivy, sauvegardes Restic et suivi des ressources Docker. Pensé pour centraliser la maintenance d'un homelab.
 
 - [**scrob-arvio**](https://github.com/Aerya/scrob-arvio)
   Ce fork de Scrob ajoute l'intégration directe avec SeerrCatalog pour Stremio/Ether-Remix, des demandes via Seerr, l'historique automatique et le suivi des envois à Bingebase. Il gère également les mises à jour automatiques et la migration des anciennes installations.
