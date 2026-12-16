@@ -45,9 +45,9 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 #### Au hasard du blog
 
 <p>
-  <a href="https://upandclear.org/2019/04/30/nouveau-clavier-gaming-tres-bon-et-pas-cher-klim-dash/"><img align="left" src="https://upandclear.org/wp-content/uploads/2019/04/une-3810-300x300.jpg" width="120" alt="Nouveau clavier gaming, très bon et pas cher : KLIM DASH" /></a>
-  <a href="https://upandclear.org/2019/04/30/nouveau-clavier-gaming-tres-bon-et-pas-cher-klim-dash/"><b>Nouveau clavier gaming, très bon et pas cher : KLIM DASH</b></a><br/>
-  <sub>30 avr 2019</sub>
+  <a href="https://upandclear.org/2015/11/09/webconsole-une-console-ssh-like-via-php-pour-serveurs-nas/"><img align="left" src="https://upandclear.org/wp-content/uploads/2015/11/une-3438-300x300.jpg" width="120" alt="WebConsole : une console SSH-like, via PHP, pour serveurs, NAS…" /></a>
+  <a href="https://upandclear.org/2015/11/09/webconsole-une-console-ssh-like-via-php-pour-serveurs-nas/"><b>WebConsole : une console SSH-like, via PHP, pour serveurs, NAS…</b></a><br/>
+  <sub>9 nov 2015</sub>
 </p>
 <br clear="left"/>
 <!-- BLOG:END -->
@@ -63,8 +63,11 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 - ★ 9 · [**Ether-Remix**](https://github.com/Remix-Media/Ether-Remix)
   Ether-Remix est un serveur multimédia à la demande basé sur Ether, enrichi d'un catalogue français, de bibliothèques personnalisées et du streaming musical. Il agrège vos sources distantes et fichiers locaux pour une lecture fluide dans vos applications habituelles.
 
-- ★ 189 · [**Dockge-Enhanced**](https://github.com/Aerya/Dockge-Enhanced)
+- ★ 190 · [**Dockge-Enhanced**](https://github.com/Aerya/Dockge-Enhanced)
   Fork de Dockge qui ajoute surveillance d'images, scans Trivy, sauvegardes Restic et suivi des ressources Docker. Pensé pour centraliser la maintenance d'un homelab.
+
+- ★ 3 · [**scrobr**](https://github.com/Aerya/scrobr)
+  Portage iOS de Scrobr, client Scrob pour iPhone et iPad. Fournit une IPA installable avec AltStore, SideStore ou Sideloadly, une interface française et les demandes de films et séries via Scrob.
 
 - ★ 1 · [**Shield-Controller**](https://github.com/Aerya/Shield-Controller)
   Shield Controller permet de gérer un NVIDIA Shield / Android TV depuis un navigateur, offrant des fonctionnalités telles que le contrôle à distance, l'installation d'APK, la gestion des applications et l'accès aux informations système. Il inclut également un explorateur de fichiers, un terminal ADB et des options d'optimisation.
@@ -78,13 +81,13 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 - ★ 5 · [**stremio-rss-catalog**](https://github.com/Aerya/stremio-rss-catalog)
   Addon Stremio qui génère des catalogues depuis des flux RSS, Prowlarr ou NZBHydra2. Il permet d'intégrer des sources personnalisées directement dans Stremio.
 
-- ★ 5 · [**nexotv-enhanced**](https://github.com/Aerya/nexotv-enhanced)
-  NexoTV Enhanced est un addon Stremio pour IPTV, fork de joaosavi/nexotv, offrant des chaînes TV en direct, des catalogues de films et séries, et des options de configuration avancées. Il inclut la gestion multi-source, la sélection de catégories, l'enrichissement TMDB et des sauvegardes de configuration.
-
 ---
 
 <details>
 <summary>Autres repos</summary>
+
+- ★ 5 · [**nexotv-enhanced**](https://github.com/Aerya/nexotv-enhanced)
+  NexoTV Enhanced est un addon Stremio pour IPTV, fork de joaosavi/nexotv, offrant des chaînes TV en direct, des catalogues de films et séries, et des options de configuration avancées. Il inclut la gestion multi-source, la sélection de catégories, l'enrichissement TMDB et des sauvegardes de configuration.
 
 - ★ 1 · [**MiniVid**](https://github.com/Aerya/MiniVid)
   Application pour indexer, lire, taguer et mettre en favoris des vidéos locales. Elle vise une gestion simple d'une bibliothèque vidéo personnelle.
@@ -106,9 +109,6 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 
 - [**github-discord-notifier**](https://github.com/Aerya/github-discord-notifier)
   Ce projet Python permet d'envoyer des notifications GitHub vers Discord via des webhooks, avec une interface web pour la configuration et une sécurité renforcée. Il gère divers événements comme les issues, les pull requests et les actions GitHub.
-
-- ★ 3 · [**scrobr**](https://github.com/Aerya/scrobr)
-  Portage iOS de Scrobr, client Scrob pour iPhone et iPad. Fournit une IPA installable avec AltStore, SideStore ou Sideloadly, une interface française et les demandes de films et séries via Scrob.
 
 - ★ 8 · [**PowerWatch**](https://github.com/Aerya/PowerWatch)
   Surveille la consommation électrique de vos machines et centralise les relevés dans une interface simple.
