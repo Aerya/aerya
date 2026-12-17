@@ -45,9 +45,9 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 #### Au hasard du blog
 
 <p>
-  <a href="https://upandclear.org/2021/11/28/stocker-via-rclone-sur-des-teamdrives-dun-compte-gmail-partie-1-les-outils-necessaires/"><img align="left" src="https://upandclear.org/wp-content/uploads/2021/11/une-3925-300x300.jpg" width="120" alt="Stocker via rClone sur des Teamdrives d’un compte Gmail – Partie 1 : TeamDrives et rClone" /></a>
-  <a href="https://upandclear.org/2021/11/28/stocker-via-rclone-sur-des-teamdrives-dun-compte-gmail-partie-1-les-outils-necessaires/"><b>Stocker via rClone sur des Teamdrives d’un compte Gmail – Partie 1 : TeamDrives et rClone</b></a><br/>
-  <sub>28 nov 2021</sub>
+  <a href="https://upandclear.org/2022/02/13/seedsync-automatiser-le-dl-depuis-un-serveur-ssh/"><img align="left" src="https://upandclear.org/wp-content/uploads/2022/02/une-3976-300x300.jpg" width="120" alt="SeedSync : automatiser le DL depuis un serveur (en SSH/sFTP)" /></a>
+  <a href="https://upandclear.org/2022/02/13/seedsync-automatiser-le-dl-depuis-un-serveur-ssh/"><b>SeedSync : automatiser le DL depuis un serveur (en SSH/sFTP)</b></a><br/>
+  <sub>13 fév 2022</sub>
 </p>
 <br clear="left"/>
 <!-- BLOG:END -->
