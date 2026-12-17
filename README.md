@@ -45,9 +45,9 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 #### Au hasard du blog
 
 <p>
-  <a href="https://upandclear.org/2021/01/15/samsung-note-9-dual-sim-msd/"><img align="left" src="https://upandclear.org/wp-content/uploads/2021/01/une-3853-300x300.jpg" width="120" alt="Samsung Note 9 : dual SIM + mSD (et bypass bridage de SAMSUNG)" /></a>
-  <a href="https://upandclear.org/2021/01/15/samsung-note-9-dual-sim-msd/"><b>Samsung Note 9 : dual SIM + mSD (et bypass bridage de SAMSUNG)</b></a><br/>
-  <sub>15 jan 2021</sub>
+  <a href="https://upandclear.org/2015/11/15/gafa-google-apple-facebook-amazon-les-connaissez-vous-vraiment/"><img align="left" src="https://upandclear.org/wp-content/uploads/2015/11/une-3441-300x300.jpg" width="120" alt="GAFA – Google, Apple, Facebook, Amazon : les connaissez-vous ? Vraiment ?" /></a>
+  <a href="https://upandclear.org/2015/11/15/gafa-google-apple-facebook-amazon-les-connaissez-vous-vraiment/"><b>GAFA – Google, Apple, Facebook, Amazon : les connaissez-vous ? Vraiment ?</b></a><br/>
+  <sub>15 nov 2015</sub>
 </p>
 <br clear="left"/>
 <!-- BLOG:END -->
