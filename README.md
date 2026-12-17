@@ -45,9 +45,9 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 #### Au hasard du blog
 
 <p>
-  <a href="https://upandclear.org/2015/11/15/gafa-google-apple-facebook-amazon-les-connaissez-vous-vraiment/"><img align="left" src="https://upandclear.org/wp-content/uploads/2015/11/une-3441-300x300.jpg" width="120" alt="GAFA – Google, Apple, Facebook, Amazon : les connaissez-vous ? Vraiment ?" /></a>
-  <a href="https://upandclear.org/2015/11/15/gafa-google-apple-facebook-amazon-les-connaissez-vous-vraiment/"><b>GAFA – Google, Apple, Facebook, Amazon : les connaissez-vous ? Vraiment ?</b></a><br/>
-  <sub>15 nov 2015</sub>
+  <a href="https://upandclear.org/2025/10/19/boxarr-le-box-office-dans-radarr/"><img align="left" src="https://upandclear.org/wp-content/uploads/2025/10/une-1847-300x300.jpg" width="120" alt="Boxarr : le Box Office dans Radarr" /></a>
+  <a href="https://upandclear.org/2025/10/19/boxarr-le-box-office-dans-radarr/"><b>Boxarr : le Box Office dans Radarr</b></a><br/>
+  <sub>19 oct 2025</sub>
 </p>
 <br clear="left"/>
 <!-- BLOG:END -->
@@ -57,13 +57,16 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 <!-- REPOS:START -->
 ### Dernières mises à jour
 
-- ★ 9 · [**Ether-Remix**](https://github.com/Remix-Media/Ether-Remix)
+- ★ 10 · [**Ether-Remix**](https://github.com/Remix-Media/Ether-Remix)
   Ether-Remix est un serveur multimédia à la demande basé sur Ether, enrichi d'un catalogue français, de bibliothèques personnalisées et du streaming musical. Il agrège vos sources distantes et fichiers locaux pour une lecture fluide dans vos applications habituelles.
 
 - [**AdGuardFilters-pour-iOS**](https://github.com/Aerya/AdGuardFilters-pour-iOS)
   Filtres AdGuard optimisés pour iOS, destinés à renforcer le blocage sur mobile. Le dépôt sert de source maintenue pour appliquer ces règles facilement.
 
-- ★ 190 · [**Dockge-Enhanced**](https://github.com/Aerya/Dockge-Enhanced)
+- ★ 19 · [**Gluetun-Companion**](https://github.com/Aerya/Gluetun-Companion)
+  Gluetun Companion est une interface web en Python pour gérer le container VPN Gluetun, offrant des benchmarks, une sélection automatique de serveurs, la gestion des containers dépendants et des notifications. Il est compatible avec WireGuard et OpenVPN, et supporte plusieurs fournisseurs VPN comme AirVPN et ProtonVPN.
+
+- ★ 191 · [**Dockge-Enhanced**](https://github.com/Aerya/Dockge-Enhanced)
   Fork de Dockge qui ajoute surveillance d'images, scans Trivy, sauvegardes Restic et suivi des ressources Docker. Pensé pour centraliser la maintenance d'un homelab.
 
 - ★ 3 · [**scrobr**](https://github.com/Aerya/scrobr)
@@ -71,9 +74,6 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 
 - ★ 1 · [**Shield-Controller**](https://github.com/Aerya/Shield-Controller)
   Shield Controller permet de gérer un NVIDIA Shield / Android TV depuis un navigateur, offrant des fonctionnalités telles que le contrôle à distance, l'installation d'APK, la gestion des applications et l'accès aux informations système. Il inclut également un explorateur de fichiers, un terminal ADB et des options d'optimisation.
-
-- ★ 18 · [**Gluetun-Companion**](https://github.com/Aerya/Gluetun-Companion)
-  Gluetun Companion est une interface web en Python pour gérer le container Gluetun, permettant le benchmark automatique des serveurs VPN, la sélection du meilleur serveur selon l'usage, la gestion des containers dépendants et le suivi des métriques. Il est compatible avec WireGuard et OpenVPN, et supporte plusieurs fournisseurs VPN comme AirVPN et ProtonVPN.
 
 - ★ 44 · [**tracker-dashboard**](https://github.com/Tracker-Dashboard/tracker-dashboard)
   Tableau de bord qui regroupe les statistiques importantes de trackers au même endroit. Il évite d'ouvrir chaque service séparément pour suivre l'activité.
