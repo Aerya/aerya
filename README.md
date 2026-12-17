@@ -14,6 +14,20 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 #### Les derniers
 
 <p>
+  <a href="https://upandclear.org/2026/12/17/libnup-seedbox-a-1-90e-avec-usenet-debridage-ddl-vpn-ftp-et-addon-stremio/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/12/libnup-entete-officiel-300x300.png" width="72" alt="Libnup : seedbox à 1.90€ avec Usenet, débridage DDL, VPN, FTP et addon Stremio" /></a>
+  <a href="https://upandclear.org/2026/12/17/libnup-seedbox-a-1-90e-avec-usenet-debridage-ddl-vpn-ftp-et-addon-stremio/"><b>Libnup : seedbox à 1.90€ avec Usenet, débridage DDL, VPN, FTP et addon Stremio</b></a><br/>
+  <sub>17 déc 2026</sub>
+</p>
+<br clear="left"/>
+
+<p>
+  <a href="https://upandclear.org/2026/12/17/tivra-a-la-place-de-tivimate-sur-androidtv-iptv-et-jellyfin-dans-la-meme-appli/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/12/tivra-cover-300x300.webp" width="72" alt="TIVRA à la place de TiviMate sur AndroidTV : IPTV et Jellyfin dans la même appli" /></a>
+  <a href="https://upandclear.org/2026/12/17/tivra-a-la-place-de-tivimate-sur-androidtv-iptv-et-jellyfin-dans-la-meme-appli/"><b>TIVRA à la place de TiviMate sur AndroidTV : IPTV et Jellyfin dans la même appli</b></a><br/>
+  <sub>17 déc 2026</sub>
+</p>
+<br clear="left"/>
+
+<p>
   <a href="https://upandclear.org/2026/12/12/adguardhome-en-haute-disponibilite-bascule-actif-secours-avec-technitium-pour-la-resolution-dns-censure-limitee/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/12/adguard-technitium-entete-v2-300x300.png" width="72" alt="AdGuardHome en haute disponibilité (bascule actif/secours) avec Technitium pour la résolution DNS (censure limitée)" /></a>
   <a href="https://upandclear.org/2026/12/12/adguardhome-en-haute-disponibilite-bascule-actif-secours-avec-technitium-pour-la-resolution-dns-censure-limitee/"><b>AdGuardHome en haute disponibilité (bascule actif/secours) avec Technitium pour la résolution DNS (censure limitée)</b></a><br/>
   <sub>12 déc 2026</sub>
@@ -27,27 +41,13 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 </p>
 <br clear="left"/>
 
-<p>
-  <a href="https://upandclear.org/2026/12/06/scrobr-sur-ios-suivi-des-films-et-series-demandes-seerr-et-seerrcatalog/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/12/scrob-ios-entete-300x300.png" width="72" alt="Scrobr sur iOS : suivi des films et séries, demandes Seerr et SeerrCatalog" /></a>
-  <a href="https://upandclear.org/2026/12/06/scrobr-sur-ios-suivi-des-films-et-series-demandes-seerr-et-seerrcatalog/"><b>Scrobr sur iOS : suivi des films et séries, demandes Seerr et SeerrCatalog</b></a><br/>
-  <sub>6 déc 2026</sub>
-</p>
-<br clear="left"/>
-
-<p>
-  <a href="https://upandclear.org/2026/12/02/hydranos-race-hoard-vpn-proxies-client-bittorrent/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/12/hydranos-tuto-entete-300x300.png" width="72" alt="Hydranos : Race, Hoard, VPN et proxies dans un même client BitTorrent" /></a>
-  <a href="https://upandclear.org/2026/12/02/hydranos-race-hoard-vpn-proxies-client-bittorrent/"><b>Hydranos : Race, Hoard, VPN et proxies dans un même client BitTorrent</b></a><br/>
-  <sub>2 déc 2026</sub>
-</p>
-<br clear="left"/>
-
 
 #### Au hasard du blog
 
 <p>
-  <a href="https://upandclear.org/2025/10/19/boxarr-le-box-office-dans-radarr/"><img align="left" src="https://upandclear.org/wp-content/uploads/2025/10/une-1847-300x300.jpg" width="120" alt="Boxarr : le Box Office dans Radarr" /></a>
-  <a href="https://upandclear.org/2025/10/19/boxarr-le-box-office-dans-radarr/"><b>Boxarr : le Box Office dans Radarr</b></a><br/>
-  <sub>19 oct 2025</sub>
+  <a href="https://upandclear.org/2021/11/28/stocker-via-rclone-sur-des-teamdrives-dun-compte-gmail-partie-1-les-outils-necessaires/"><img align="left" src="https://upandclear.org/wp-content/uploads/2021/11/une-3925-300x300.jpg" width="120" alt="Stocker via rClone sur des Teamdrives d’un compte Gmail – Partie 1 : TeamDrives et rClone" /></a>
+  <a href="https://upandclear.org/2021/11/28/stocker-via-rclone-sur-des-teamdrives-dun-compte-gmail-partie-1-les-outils-necessaires/"><b>Stocker via rClone sur des Teamdrives d’un compte Gmail – Partie 1 : TeamDrives et rClone</b></a><br/>
+  <sub>28 nov 2021</sub>
 </p>
 <br clear="left"/>
 <!-- BLOG:END -->
@@ -56,6 +56,18 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 
 <!-- REPOS:START -->
 ### Dernières mises à jour
+
+- ★ 192 · [**Dockge-Enhanced**](https://github.com/Aerya/Dockge-Enhanced)
+  Fork de Dockge qui ajoute surveillance d'images, scans Trivy, sauvegardes Restic et suivi des ressources Docker. Pensé pour centraliser la maintenance d'un homelab.
+
+- ★ 44 · [**tracker-dashboard**](https://github.com/Tracker-Dashboard/tracker-dashboard)
+  Tableau de bord qui regroupe les statistiques importantes de trackers au même endroit. Il évite d'ouvrir chaque service séparément pour suivre l'activité.
+
+- ★ 1 · [**Shield-Controller**](https://github.com/Aerya/Shield-Controller)
+  Shield Controller permet de gérer un NVIDIA Shield / Android TV depuis un navigateur, offrant des fonctionnalités telles que le contrôle à distance, l'installation d'APK, la gestion des applications et l'accès aux informations système. Il inclut également un explorateur de fichiers, un terminal ADB et des options d'optimisation.
+
+- [**scrob-arvio**](https://github.com/Aerya/scrob-arvio)
+  Ce fork de Scrob ajoute la reprise SIMKL, l'ajout direct à SeerrCatalog, les demandes Seerr, l'historique Bingebase automatique et les mises à jour officielles automatiques. ARVIO est maintenant intégré à Scrob officiel.
 
 - ★ 10 · [**Ether-Remix**](https://github.com/Remix-Media/Ether-Remix)
   Ether-Remix est un serveur multimédia à la demande basé sur Ether, enrichi d'un catalogue français, de bibliothèques personnalisées et du streaming musical. Il agrège vos sources distantes et fichiers locaux pour une lecture fluide dans vos applications habituelles.
@@ -66,25 +78,16 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 - ★ 19 · [**Gluetun-Companion**](https://github.com/Aerya/Gluetun-Companion)
   Gluetun Companion est une interface web en Python pour gérer le container VPN Gluetun, offrant des benchmarks, une sélection automatique de serveurs, la gestion des containers dépendants et des notifications. Il est compatible avec WireGuard et OpenVPN, et supporte plusieurs fournisseurs VPN comme AirVPN et ProtonVPN.
 
-- ★ 191 · [**Dockge-Enhanced**](https://github.com/Aerya/Dockge-Enhanced)
-  Fork de Dockge qui ajoute surveillance d'images, scans Trivy, sauvegardes Restic et suivi des ressources Docker. Pensé pour centraliser la maintenance d'un homelab.
-
 - ★ 3 · [**scrobr**](https://github.com/Aerya/scrobr)
   Portage iOS de Scrobr, client Scrob pour iPhone et iPad. Fournit une IPA installable avec AltStore, SideStore ou Sideloadly, une interface française et les demandes de films et séries via Scrob.
-
-- ★ 1 · [**Shield-Controller**](https://github.com/Aerya/Shield-Controller)
-  Shield Controller permet de gérer un NVIDIA Shield / Android TV depuis un navigateur, offrant des fonctionnalités telles que le contrôle à distance, l'installation d'APK, la gestion des applications et l'accès aux informations système. Il inclut également un explorateur de fichiers, un terminal ADB et des options d'optimisation.
-
-- ★ 44 · [**tracker-dashboard**](https://github.com/Tracker-Dashboard/tracker-dashboard)
-  Tableau de bord qui regroupe les statistiques importantes de trackers au même endroit. Il évite d'ouvrir chaque service séparément pour suivre l'activité.
-
-- ★ 5 · [**stremio-rss-catalog**](https://github.com/Aerya/stremio-rss-catalog)
-  Addon Stremio qui génère des catalogues depuis des flux RSS, Prowlarr ou NZBHydra2. Il permet d'intégrer des sources personnalisées directement dans Stremio.
 
 ---
 
 <details>
 <summary>Autres repos</summary>
+
+- ★ 5 · [**stremio-rss-catalog**](https://github.com/Aerya/stremio-rss-catalog)
+  Addon Stremio qui génère des catalogues depuis des flux RSS, Prowlarr ou NZBHydra2. Il permet d'intégrer des sources personnalisées directement dans Stremio.
 
 - ★ 5 · [**nexotv-enhanced**](https://github.com/Aerya/nexotv-enhanced)
   NexoTV Enhanced est un addon Stremio pour IPTV, fork de joaosavi/nexotv, offrant des chaînes TV en direct, des catalogues de films et séries, et des options de configuration avancées. Il inclut la gestion multi-source, la sélection de catégories, l'enrichissement TMDB et des sauvegardes de configuration.
@@ -103,9 +106,6 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 
 - [**HomeGuard**](https://github.com/Aerya/HomeGuard)
   Serveur WireGuard en Docker pour utiliser son propre serveur DNS (AdGuard Home, Pi-hole…) depuis un smartphone, même en dehors du réseau local.
-
-- [**scrob-arvio**](https://github.com/Aerya/scrob-arvio)
-  Ce fork de Scrob ajoute l'intégration directe avec SeerrCatalog pour Stremio/Ether-Remix, des demandes via Seerr, l'historique automatique et le suivi des envois à Bingebase. Il gère également les mises à jour automatiques et la migration des anciennes installations.
 
 - [**github-discord-notifier**](https://github.com/Aerya/github-discord-notifier)
   Ce projet Python permet d'envoyer des notifications GitHub vers Discord via des webhooks, avec une interface web pour la configuration et une sécurité renforcée. Il gère divers événements comme les issues, les pull requests et les actions GitHub.
