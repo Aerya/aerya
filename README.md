@@ -45,9 +45,9 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 #### Au hasard du blog
 
 <p>
-  <a href="https://upandclear.org/2015/08/24/passer-de-windows-a-linux-sans-trop-perdre-ses-reperes/"><img align="left" src="https://upandclear.org/wp-content/uploads/2015/08/une-3348-300x300.jpg" width="120" alt="Passer de Windows à Linux, sans (trop) perdre ses repères" /></a>
-  <a href="https://upandclear.org/2015/08/24/passer-de-windows-a-linux-sans-trop-perdre-ses-reperes/"><b>Passer de Windows à Linux, sans (trop) perdre ses repères</b></a><br/>
-  <sub>24 août 2015</sub>
+  <a href="https://upandclear.org/2016/04/03/jackett-votre-moteur-de-recherche-bittorrent-personnalise/"><img align="left" src="https://upandclear.org/wp-content/uploads/2016/04/une-3516-300x300.jpg" width="120" alt="Jackett : votre moteur de recherche BitTorrent personnalisé" /></a>
+  <a href="https://upandclear.org/2016/04/03/jackett-votre-moteur-de-recherche-bittorrent-personnalise/"><b>Jackett : votre moteur de recherche BitTorrent personnalisé</b></a><br/>
+  <sub>3 avr 2016</sub>
 </p>
 <br clear="left"/>
 <!-- BLOG:END -->
