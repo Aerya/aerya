@@ -45,9 +45,9 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 #### Au hasard du blog
 
 <p>
-  <a href="https://upandclear.org/2016/08/25/relancer-un-scriptune-application-lors-dun-reboot/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/11/upandclear-generique-300x300.jpg" width="120" alt="Cron : relancer un script/une application lors d’un reboot" /></a>
-  <a href="https://upandclear.org/2016/08/25/relancer-un-scriptune-application-lors-dun-reboot/"><b>Cron : relancer un script/une application lors d’un reboot</b></a><br/>
-  <sub>25 août 2016</sub>
+  <a href="https://upandclear.org/2015/08/24/passer-de-windows-a-linux-sans-trop-perdre-ses-reperes/"><img align="left" src="https://upandclear.org/wp-content/uploads/2015/08/une-3348-300x300.jpg" width="120" alt="Passer de Windows à Linux, sans (trop) perdre ses repères" /></a>
+  <a href="https://upandclear.org/2015/08/24/passer-de-windows-a-linux-sans-trop-perdre-ses-reperes/"><b>Passer de Windows à Linux, sans (trop) perdre ses repères</b></a><br/>
+  <sub>24 août 2015</sub>
 </p>
 <br clear="left"/>
 <!-- BLOG:END -->
@@ -57,13 +57,16 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 <!-- REPOS:START -->
 ### Dernières mises à jour
 
+- ★ 19 · [**Gluetun-Companion**](https://github.com/Aerya/Gluetun-Companion)
+  Gluetun-Companion est une interface web en Python pour piloter Gluetun, permettant de comparer les serveurs VPN, de gérer les connexions WireGuard/OpenVPN et de suivre le débit du tunnel. Il offre des fonctionnalités pour analyser le trafic, automatiser les bascules VPN et surveiller le service à distance via API.
+
 - ★ 10 · [**Ether-Remix**](https://github.com/Remix-Media/Ether-Remix)
   Ether-Remix est un serveur multimédia à la demande basé sur Ether, enrichi d'un catalogue français, de bibliothèques personnalisées et du streaming musical. Il agrège vos sources distantes et fichiers locaux pour une lecture fluide dans vos applications habituelles.
 
 - ★ 45 · [**tracker-dashboard**](https://github.com/Tracker-Dashboard/tracker-dashboard)
   Tableau de bord qui regroupe les statistiques importantes de trackers au même endroit. Il évite d'ouvrir chaque service séparément pour suivre l'activité.
 
-- ★ 4 · [**scrobr**](https://github.com/Aerya/scrobr)
+- ★ 5 · [**scrobr**](https://github.com/Aerya/scrobr)
   Portage iOS de Scrobr, client Scrob pour iPhone et iPad. Fournit une IPA installable avec AltStore, SideStore ou Sideloadly, une interface française et les demandes de films et séries via Scrob.
 
 - [**AdGuardFilters-pour-iOS**](https://github.com/Aerya/AdGuardFilters-pour-iOS)
@@ -71,9 +74,6 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 
 - ★ 5 · [**nexotv-enhanced**](https://github.com/Aerya/nexotv-enhanced)
   NexoTV Enhanced est un addon Stremio pour IPTV, fork de joaosavi/nexotv, offrant des chaînes TV en direct, des catalogues de films et séries, et des options de configuration avancées. Il inclut la gestion multi-source, la sélection de catégories, l'enrichissement TMDB et des sauvegardes de configuration.
-
-- ★ 19 · [**Gluetun-Companion**](https://github.com/Aerya/Gluetun-Companion)
-  Gluetun Companion est une interface web en Python pour gérer le container VPN Gluetun, offrant des benchmarks, une sélection automatique de serveurs, la gestion des containers dépendants et des notifications. Il est compatible avec WireGuard et OpenVPN, et supporte plusieurs fournisseurs VPN comme AirVPN et ProtonVPN.
 
 - [**scrob-arvio**](https://github.com/Aerya/scrob-arvio)
   Ce fork de Scrob ajoute la reprise SIMKL, l'ajout direct à SeerrCatalog, les demandes Seerr, l'historique Bingebase automatique et les mises à jour officielles automatiques. ARVIO est maintenant intégré à Scrob officiel.
