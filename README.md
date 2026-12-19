@@ -45,9 +45,9 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 #### Au hasard du blog
 
 <p>
-  <a href="https://upandclear.org/2026/03/29/mobsf-framework-package-en-docker-pour-analyser-des-applications-mobiles/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/03/une-2737-300x300.jpg" width="120" alt="MobSF : framework packagé en Docker pour analyser des applications mobiles" /></a>
-  <a href="https://upandclear.org/2026/03/29/mobsf-framework-package-en-docker-pour-analyser-des-applications-mobiles/"><b>MobSF : framework packagé en Docker pour analyser des applications mobiles</b></a><br/>
-  <sub>29 mar 2026</sub>
+  <a href="https://upandclear.org/2016/09/17/petite-baisse-de-rythmepresence-preparation-depart-en-correze/"><img align="left" src="https://upandclear.org/wp-content/uploads/2016/09/une-3620-300x300.jpg" width="120" alt="Petite baisse de rythme/présence : préparation départ en Corrèze" /></a>
+  <a href="https://upandclear.org/2016/09/17/petite-baisse-de-rythmepresence-preparation-depart-en-correze/"><b>Petite baisse de rythme/présence : préparation départ en Corrèze</b></a><br/>
+  <sub>17 sep 2016</sub>
 </p>
 <br clear="left"/>
 <!-- BLOG:END -->
@@ -57,6 +57,9 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 <!-- REPOS:START -->
 ### Dernières mises à jour
 
+- ★ 45 · [**tracker-dashboard**](https://github.com/Tracker-Dashboard/tracker-dashboard)
+  Tableau de bord qui regroupe les statistiques importantes de trackers au même endroit. Il évite d'ouvrir chaque service séparément pour suivre l'activité.
+
 - ★ 10 · [**Ether-Remix**](https://github.com/Remix-Media/Ether-Remix)
   Ether-Remix est un serveur multimédia à la demande basé sur Ether, enrichi d'un catalogue français, de bibliothèques personnalisées et du streaming musical. Il agrège vos sources distantes et fichiers locaux pour une lecture fluide dans vos applications habituelles.
 
@@ -65,9 +68,6 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 
 - ★ 195 · [**Dockge-Enhanced**](https://github.com/Aerya/Dockge-Enhanced)
   Fork de Dockge qui ajoute surveillance d'images, scans Trivy, sauvegardes Restic et suivi des ressources Docker. Pensé pour centraliser la maintenance d'un homelab.
-
-- ★ 45 · [**tracker-dashboard**](https://github.com/Tracker-Dashboard/tracker-dashboard)
-  Tableau de bord qui regroupe les statistiques importantes de trackers au même endroit. Il évite d'ouvrir chaque service séparément pour suivre l'activité.
 
 - ★ 19 · [**Gluetun-Companion**](https://github.com/Aerya/Gluetun-Companion)
   Gluetun-Companion est une interface web en Python pour piloter Gluetun, permettant de comparer les serveurs VPN, de gérer les connexions WireGuard/OpenVPN et de suivre le débit du tunnel. Il offre des fonctionnalités pour analyser le trafic, automatiser les bascules VPN et surveiller le service à distance via API.
