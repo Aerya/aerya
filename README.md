@@ -45,9 +45,9 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 #### Au hasard du blog
 
 <p>
-  <a href="https://upandclear.org/2016/09/17/petite-baisse-de-rythmepresence-preparation-depart-en-correze/"><img align="left" src="https://upandclear.org/wp-content/uploads/2016/09/une-3620-300x300.jpg" width="120" alt="Petite baisse de rythme/présence : préparation départ en Corrèze" /></a>
-  <a href="https://upandclear.org/2016/09/17/petite-baisse-de-rythmepresence-preparation-depart-en-correze/"><b>Petite baisse de rythme/présence : préparation départ en Corrèze</b></a><br/>
-  <sub>17 sep 2016</sub>
+  <a href="https://upandclear.org/2015/11/01/aurous-le-popcorntime-de-la-musique-mort-avant-detre-lance/"><img align="left" src="https://upandclear.org/wp-content/uploads/2015/11/une-3433-300x300.jpg" width="120" alt="Aurous, le popcorntime de la musique : chronique d’une mort annoncée" /></a>
+  <a href="https://upandclear.org/2015/11/01/aurous-le-popcorntime-de-la-musique-mort-avant-detre-lance/"><b>Aurous, le popcorntime de la musique : chronique d’une mort annoncée</b></a><br/>
+  <sub>1 nov 2015</sub>
 </p>
 <br clear="left"/>
 <!-- BLOG:END -->
