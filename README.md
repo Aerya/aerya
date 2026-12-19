@@ -45,9 +45,9 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 #### Au hasard du blog
 
 <p>
-  <a href="https://upandclear.org/2016/04/03/jackett-votre-moteur-de-recherche-bittorrent-personnalise/"><img align="left" src="https://upandclear.org/wp-content/uploads/2016/04/une-3516-300x300.jpg" width="120" alt="Jackett : votre moteur de recherche BitTorrent personnalisé" /></a>
-  <a href="https://upandclear.org/2016/04/03/jackett-votre-moteur-de-recherche-bittorrent-personnalise/"><b>Jackett : votre moteur de recherche BitTorrent personnalisé</b></a><br/>
-  <sub>3 avr 2016</sub>
+  <a href="https://upandclear.org/2026/03/29/mobsf-framework-package-en-docker-pour-analyser-des-applications-mobiles/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/03/une-2737-300x300.jpg" width="120" alt="MobSF : framework packagé en Docker pour analyser des applications mobiles" /></a>
+  <a href="https://upandclear.org/2026/03/29/mobsf-framework-package-en-docker-pour-analyser-des-applications-mobiles/"><b>MobSF : framework packagé en Docker pour analyser des applications mobiles</b></a><br/>
+  <sub>29 mar 2026</sub>
 </p>
 <br clear="left"/>
 <!-- BLOG:END -->
@@ -57,20 +57,20 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 <!-- REPOS:START -->
 ### Dernières mises à jour
 
-- ★ 19 · [**Gluetun-Companion**](https://github.com/Aerya/Gluetun-Companion)
-  Gluetun-Companion est une interface web en Python pour piloter Gluetun, permettant de comparer les serveurs VPN, de gérer les connexions WireGuard/OpenVPN et de suivre le débit du tunnel. Il offre des fonctionnalités pour analyser le trafic, automatiser les bascules VPN et surveiller le service à distance via API.
-
 - ★ 10 · [**Ether-Remix**](https://github.com/Remix-Media/Ether-Remix)
   Ether-Remix est un serveur multimédia à la demande basé sur Ether, enrichi d'un catalogue français, de bibliothèques personnalisées et du streaming musical. Il agrège vos sources distantes et fichiers locaux pour une lecture fluide dans vos applications habituelles.
+
+- [**AdGuardFilters-pour-iOS**](https://github.com/Aerya/AdGuardFilters-pour-iOS)
+  Filtres AdGuard optimisés pour iOS, destinés à renforcer le blocage sur mobile. Le dépôt sert de source maintenue pour appliquer ces règles facilement.
+
+- ★ 195 · [**Dockge-Enhanced**](https://github.com/Aerya/Dockge-Enhanced)
+  Fork de Dockge qui ajoute surveillance d'images, scans Trivy, sauvegardes Restic et suivi des ressources Docker. Pensé pour centraliser la maintenance d'un homelab.
 
 - ★ 45 · [**tracker-dashboard**](https://github.com/Tracker-Dashboard/tracker-dashboard)
   Tableau de bord qui regroupe les statistiques importantes de trackers au même endroit. Il évite d'ouvrir chaque service séparément pour suivre l'activité.
 
-- ★ 5 · [**scrobr**](https://github.com/Aerya/scrobr)
-  Portage iOS de Scrobr, client Scrob pour iPhone et iPad. Fournit une IPA installable avec AltStore, SideStore ou Sideloadly, une interface française et les demandes de films et séries via Scrob.
-
-- [**AdGuardFilters-pour-iOS**](https://github.com/Aerya/AdGuardFilters-pour-iOS)
-  Filtres AdGuard optimisés pour iOS, destinés à renforcer le blocage sur mobile. Le dépôt sert de source maintenue pour appliquer ces règles facilement.
+- ★ 19 · [**Gluetun-Companion**](https://github.com/Aerya/Gluetun-Companion)
+  Gluetun-Companion est une interface web en Python pour piloter Gluetun, permettant de comparer les serveurs VPN, de gérer les connexions WireGuard/OpenVPN et de suivre le débit du tunnel. Il offre des fonctionnalités pour analyser le trafic, automatiser les bascules VPN et surveiller le service à distance via API.
 
 - ★ 5 · [**nexotv-enhanced**](https://github.com/Aerya/nexotv-enhanced)
   NexoTV Enhanced est un addon Stremio pour IPTV, fork de joaosavi/nexotv, offrant des chaînes TV en direct, des catalogues de films et séries, et des options de configuration avancées. Il inclut la gestion multi-source, la sélection de catégories, l'enrichissement TMDB et des sauvegardes de configuration.
@@ -88,9 +88,6 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 
 - [**github-discord-notifier**](https://github.com/Aerya/github-discord-notifier)
   Ce projet Python permet d'envoyer des notifications GitHub vers Discord via des webhooks, avec une interface web pour la configuration et une sécurité renforcée. Il gère divers événements comme les issues, les pull requests et les actions GitHub.
-
-- ★ 193 · [**Dockge-Enhanced**](https://github.com/Aerya/Dockge-Enhanced)
-  Fork de Dockge qui ajoute surveillance d'images, scans Trivy, sauvegardes Restic et suivi des ressources Docker. Pensé pour centraliser la maintenance d'un homelab.
 
 - ★ 1 · [**Shield-Controller**](https://github.com/Aerya/Shield-Controller)
   Shield Controller permet de piloter votre NVIDIA Shield ou Android TV depuis un navigateur, offrant des fonctionnalités comme la gestion des applications, le transfert de fichiers et la personnalisation des réglages. Il est disponible via Docker pour une installation simplifiée.
