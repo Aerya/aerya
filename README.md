@@ -14,30 +14,30 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 #### Les derniers
 
 <p>
+  <a href="https://upandclear.org/2026/12/20/eviter-le-leak-dip-en-passant-ses-dns-par-vpn/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/12/dns-par-mon-vpn-ed8fey-300x300.png" width="72" alt="Éviter le leak d’IP en passant ses DNS par VPN" /></a>
+  <a href="https://upandclear.org/2026/12/20/eviter-le-leak-dip-en-passant-ses-dns-par-vpn/"><b>Éviter le leak d’IP en passant ses DNS par VPN</b></a><br/>
+  <sub>20 déc 2026</sub>
+</p>
+<br clear="left"/>
+
+<p>
+  <a href="https://upandclear.org/2026/12/20/aiosources-addon-stremio-moteur-de-recherche-local-pour-les-torrents-de-mes-trackers/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/12/aiosources-catalogue-cover-300x300.png" width="72" alt="AIOSources, addon Stremio : moteur de recherche local pour les torrents de mes trackers" /></a>
+  <a href="https://upandclear.org/2026/12/20/aiosources-addon-stremio-moteur-de-recherche-local-pour-les-torrents-de-mes-trackers/"><b>AIOSources, addon Stremio : moteur de recherche local pour les torrents de mes trackers</b></a><br/>
+  <sub>20 déc 2026</sub>
+</p>
+<br clear="left"/>
+
+<p>
+  
+  <a href="https://upandclear.org/2026/12/20/non-mes-articles-tutos-ne-sont-pas-rediges-a-lia/"><b>Non, mes articles/tutos ne sont pas rédigés à l’IA</b></a><br/>
+  <sub>20 déc 2026</sub>
+</p>
+<br clear="left"/>
+
+<p>
   <a href="https://upandclear.org/2026/12/18/tracker-dashboard-statistiques-trackers-indexeurs-et-outils-lies/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/12/td-observabilite-bittorrent-usenet-300x300.png" width="72" alt="Tracker Dashboard : statistiques trackers, indexeurs et outils liés" /></a>
   <a href="https://upandclear.org/2026/12/18/tracker-dashboard-statistiques-trackers-indexeurs-et-outils-lies/"><b>Tracker Dashboard : statistiques trackers, indexeurs et outils liés</b></a><br/>
   <sub>18 déc 2026</sub>
-</p>
-<br clear="left"/>
-
-<p>
-  <a href="https://upandclear.org/2026/12/18/tracking-des-lectures-vod-tivimate-avec-scrob/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/12/shield-vod-cover-300x300.webp" width="72" alt="Tracking des lectures VoD TiviMate avec Scrob" /></a>
-  <a href="https://upandclear.org/2026/12/18/tracking-des-lectures-vod-tivimate-avec-scrob/"><b>Tracking des lectures VoD TiviMate avec Scrob</b></a><br/>
-  <sub>18 déc 2026</sub>
-</p>
-<br clear="left"/>
-
-<p>
-  <a href="https://upandclear.org/2026/12/17/libnup-seedbox-a-1-90e-avec-usenet-debridage-ddl-vpn-ftp-et-addon-stremio/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/12/libnup-entete-officiel-300x300.png" width="72" alt="Libnup : seedbox à 1.90€ avec Usenet, débridage DDL, VPN, FTP et addon Stremio" /></a>
-  <a href="https://upandclear.org/2026/12/17/libnup-seedbox-a-1-90e-avec-usenet-debridage-ddl-vpn-ftp-et-addon-stremio/"><b>Libnup : seedbox à 1.90€ avec Usenet, débridage DDL, VPN, FTP et addon Stremio</b></a><br/>
-  <sub>17 déc 2026</sub>
-</p>
-<br clear="left"/>
-
-<p>
-  <a href="https://upandclear.org/2026/12/17/tivra-a-la-place-de-tivimate-sur-androidtv-iptv-et-jellyfin-dans-la-meme-appli/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/12/tivra-cover-300x300.webp" width="72" alt="TIVRA à la place de TiviMate sur AndroidTV : IPTV et Jellyfin dans la même appli" /></a>
-  <a href="https://upandclear.org/2026/12/17/tivra-a-la-place-de-tivimate-sur-androidtv-iptv-et-jellyfin-dans-la-meme-appli/"><b>TIVRA à la place de TiviMate sur AndroidTV : IPTV et Jellyfin dans la même appli</b></a><br/>
-  <sub>17 déc 2026</sub>
 </p>
 <br clear="left"/>
 
@@ -45,9 +45,9 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 #### Au hasard du blog
 
 <p>
-  <a href="https://upandclear.org/2015/11/01/aurous-le-popcorntime-de-la-musique-mort-avant-detre-lance/"><img align="left" src="https://upandclear.org/wp-content/uploads/2015/11/une-3433-300x300.jpg" width="120" alt="Aurous, le popcorntime de la musique : chronique d’une mort annoncée" /></a>
-  <a href="https://upandclear.org/2015/11/01/aurous-le-popcorntime-de-la-musique-mort-avant-detre-lance/"><b>Aurous, le popcorntime de la musique : chronique d’une mort annoncée</b></a><br/>
-  <sub>1 nov 2015</sub>
+  <a href="https://upandclear.org/2024/09/08/docker-labels-sur-unraid/"><img align="left" src="https://upandclear.org/wp-content/uploads/2024/09/une-320-300x300.jpg" width="120" alt="Docker labels sur UNRAID" /></a>
+  <a href="https://upandclear.org/2024/09/08/docker-labels-sur-unraid/"><b>Docker labels sur UNRAID</b></a><br/>
+  <sub>8 sep 2024</sub>
 </p>
 <br clear="left"/>
 <!-- BLOG:END -->
@@ -57,14 +57,14 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 <!-- REPOS:START -->
 ### Dernières mises à jour
 
-- ★ 45 · [**tracker-dashboard**](https://github.com/Tracker-Dashboard/tracker-dashboard)
-  Tableau de bord qui regroupe les statistiques importantes de trackers au même endroit. Il évite d'ouvrir chaque service séparément pour suivre l'activité.
+- [**AdGuardFilters-pour-iOS**](https://github.com/Aerya/AdGuardFilters-pour-iOS)
+  Filtres AdGuard optimisés pour iOS, destinés à renforcer le blocage sur mobile. Le dépôt sert de source maintenue pour appliquer ces règles facilement.
 
 - ★ 10 · [**Ether-Remix**](https://github.com/Remix-Media/Ether-Remix)
   Ether-Remix est un serveur multimédia à la demande basé sur Ether, enrichi d'un catalogue français, de bibliothèques personnalisées et du streaming musical. Il agrège vos sources distantes et fichiers locaux pour une lecture fluide dans vos applications habituelles.
 
-- [**AdGuardFilters-pour-iOS**](https://github.com/Aerya/AdGuardFilters-pour-iOS)
-  Filtres AdGuard optimisés pour iOS, destinés à renforcer le blocage sur mobile. Le dépôt sert de source maintenue pour appliquer ces règles facilement.
+- ★ 45 · [**tracker-dashboard**](https://github.com/Tracker-Dashboard/tracker-dashboard)
+  Tableau de bord qui regroupe les statistiques importantes de trackers au même endroit. Il évite d'ouvrir chaque service séparément pour suivre l'activité.
 
 - ★ 195 · [**Dockge-Enhanced**](https://github.com/Aerya/Dockge-Enhanced)
   Fork de Dockge qui ajoute surveillance d'images, scans Trivy, sauvegardes Restic et suivi des ressources Docker. Pensé pour centraliser la maintenance d'un homelab.
