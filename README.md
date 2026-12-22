@@ -45,9 +45,9 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 #### Au hasard du blog
 
 <p>
-  <a href="https://upandclear.org/2024/06/22/sshwifty-webui-ssh-et-telnet/"><img align="left" src="https://upandclear.org/wp-content/uploads/2024/06/une-163-300x300.jpg" width="120" alt="SSHwifty : WebUI SSH et TELNET" /></a>
-  <a href="https://upandclear.org/2024/06/22/sshwifty-webui-ssh-et-telnet/"><b>SSHwifty : WebUI SSH et TELNET</b></a><br/>
-  <sub>22 jun 2024</sub>
+  <a href="https://upandclear.org/2015/10/31/spotify-android-gratuit-modded-sans-pub-et-avec-skipchoix-de-musique-jouee/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/11/upandclear-generique-300x300.jpg" width="120" alt="Spotify Android gratuit (modded) : sans pub et avec skip/choix de musique jouée" /></a>
+  <a href="https://upandclear.org/2015/10/31/spotify-android-gratuit-modded-sans-pub-et-avec-skipchoix-de-musique-jouee/"><b>Spotify Android gratuit (modded) : sans pub et avec skip/choix de musique jouée</b></a><br/>
+  <sub>31 oct 2015</sub>
 </p>
 <br clear="left"/>
 <!-- BLOG:END -->
@@ -59,6 +59,9 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 
 - ★ 10 · [**Ether-Remix**](https://github.com/Remix-Media/Ether-Remix)
   Ether-Remix est un serveur multimédia à la demande basé sur Ether, enrichi d'un catalogue français, de bibliothèques personnalisées et du streaming musical. Il agrège vos sources distantes et fichiers locaux pour une lecture fluide dans vos applications habituelles.
+
+- ★ 196 · [**Dockge-Enhanced**](https://github.com/Aerya/Dockge-Enhanced)
+  Fork de Dockge qui ajoute surveillance d'images, scans Trivy, sauvegardes Restic et suivi des ressources Docker. Pensé pour centraliser la maintenance d'un homelab.
 
 - ★ 1 · [**Shield-Controller**](https://github.com/Aerya/Shield-Controller)
   Shield Controller permet de piloter votre NVIDIA Shield ou Android TV depuis un navigateur, offrant des fonctionnalités comme la gestion des applications, le transfert de fichiers et la personnalisation des réglages. Il est disponible via Docker pour une installation simplifiée.
@@ -77,9 +80,6 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 
 - ★ 19 · [**Gluetun-Companion**](https://github.com/Aerya/Gluetun-Companion)
   Gluetun-Companion est une interface web en Python pour piloter Gluetun, permettant de comparer les serveurs VPN, de gérer les connexions WireGuard/OpenVPN et de suivre le débit du tunnel. Il offre des fonctionnalités pour analyser le trafic, automatiser les bascules VPN et surveiller le service à distance via API.
-
-- ★ 195 · [**Dockge-Enhanced**](https://github.com/Aerya/Dockge-Enhanced)
-  Fork de Dockge qui ajoute surveillance d'images, scans Trivy, sauvegardes Restic et suivi des ressources Docker. Pensé pour centraliser la maintenance d'un homelab.
 
 ---
 
