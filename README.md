@@ -45,9 +45,9 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 #### Au hasard du blog
 
 <p>
-  <a href="https://upandclear.org/2026/04/22/reparation-switch-double-clic-logitech-g903-lightspeed/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/04/une-2957-300x300.jpg" width="120" alt="Réparation switch double-clic Logitech G903 Lightspeed" /></a>
-  <a href="https://upandclear.org/2026/04/22/reparation-switch-double-clic-logitech-g903-lightspeed/"><b>Réparation switch double-clic Logitech G903 Lightspeed</b></a><br/>
-  <sub>22 avr 2026</sub>
+  <a href="https://upandclear.org/2021/06/22/electorrent-client-deporte-windows-mac-linux-pour-c2-b5torrent-qbittorrent-rtorrent-transmission-synology-deluge/"><img align="left" src="https://upandclear.org/wp-content/uploads/2021/06/une-3883-300x300.jpg" width="120" alt="Electorrent : client déporté Windows/Mac/Linux pour µTorrent, qBittorrent, rTorrent, Transmission, Synology &amp; Deluge" /></a>
+  <a href="https://upandclear.org/2021/06/22/electorrent-client-deporte-windows-mac-linux-pour-c2-b5torrent-qbittorrent-rtorrent-transmission-synology-deluge/"><b>Electorrent : client déporté Windows/Mac/Linux pour µTorrent, qBittorrent, rTorrent, Transmission, Synology &amp; Deluge</b></a><br/>
+  <sub>22 jun 2021</sub>
 </p>
 <br clear="left"/>
 <!-- BLOG:END -->
