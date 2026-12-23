@@ -45,9 +45,9 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 #### Au hasard du blog
 
 <p>
-  <a href="https://upandclear.org/2021/06/22/electorrent-client-deporte-windows-mac-linux-pour-c2-b5torrent-qbittorrent-rtorrent-transmission-synology-deluge/"><img align="left" src="https://upandclear.org/wp-content/uploads/2021/06/une-3883-300x300.jpg" width="120" alt="Electorrent : client déporté Windows/Mac/Linux pour µTorrent, qBittorrent, rTorrent, Transmission, Synology &amp; Deluge" /></a>
-  <a href="https://upandclear.org/2021/06/22/electorrent-client-deporte-windows-mac-linux-pour-c2-b5torrent-qbittorrent-rtorrent-transmission-synology-deluge/"><b>Electorrent : client déporté Windows/Mac/Linux pour µTorrent, qBittorrent, rTorrent, Transmission, Synology &amp; Deluge</b></a><br/>
-  <sub>22 jun 2021</sub>
+  <a href="https://upandclear.org/2015/09/05/que-contient-vraiment-le-keylogger-de-windows-10/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/11/upandclear-generique-300x300.jpg" width="120" alt="Que contient vraiment le keylogger de Windows 10 ?" /></a>
+  <a href="https://upandclear.org/2015/09/05/que-contient-vraiment-le-keylogger-de-windows-10/"><b>Que contient vraiment le keylogger de Windows 10 ?</b></a><br/>
+  <sub>5 sep 2015</sub>
 </p>
 <br clear="left"/>
 <!-- BLOG:END -->
@@ -63,7 +63,10 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 - [**AdGuardFilters-pour-iOS**](https://github.com/Aerya/AdGuardFilters-pour-iOS)
   Filtres AdGuard optimisés pour iOS, destinés à renforcer le blocage sur mobile. Le dépôt sert de source maintenue pour appliquer ces règles facilement.
 
-- ★ 197 · [**Dockge-Enhanced**](https://github.com/Aerya/Dockge-Enhanced)
+- ★ 46 · [**tracker-dashboard**](https://github.com/Tracker-Dashboard/tracker-dashboard)
+  Tableau de bord qui regroupe les statistiques importantes de trackers au même endroit. Il évite d'ouvrir chaque service séparément pour suivre l'activité.
+
+- ★ 198 · [**Dockge-Enhanced**](https://github.com/Aerya/Dockge-Enhanced)
   Fork de Dockge qui ajoute surveillance d'images, scans Trivy, sauvegardes Restic et suivi des ressources Docker. Pensé pour centraliser la maintenance d'un homelab.
 
 - ★ 1 · [**Shield-Controller**](https://github.com/Aerya/Shield-Controller)
@@ -71,9 +74,6 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 
 - [**scrob-arvio**](https://github.com/Aerya/scrob-arvio)
   Ce fork de Scrob ajoute la reprise SIMKL, l'ajout direct à SeerrCatalog, les demandes Seerr, l'historique Bingebase automatique et les mises à jour officielles automatiques. ARVIO est maintenant intégré à Scrob officiel.
-
-- ★ 46 · [**tracker-dashboard**](https://github.com/Tracker-Dashboard/tracker-dashboard)
-  Tableau de bord qui regroupe les statistiques importantes de trackers au même endroit. Il évite d'ouvrir chaque service séparément pour suivre l'activité.
 
 - ★ 5 · [**stremio-rss-catalog**](https://github.com/Aerya/stremio-rss-catalog)
   Addon Stremio qui génère des catalogues depuis des flux RSS, Prowlarr ou NZBHydra2. Il permet d'intégrer des sources personnalisées directement dans Stremio.
