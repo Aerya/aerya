@@ -45,9 +45,9 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 #### Au hasard du blog
 
 <p>
-  <a href="https://upandclear.org/2015/09/05/que-contient-vraiment-le-keylogger-de-windows-10/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/11/upandclear-generique-300x300.jpg" width="120" alt="Que contient vraiment le keylogger de Windows 10 ?" /></a>
-  <a href="https://upandclear.org/2015/09/05/que-contient-vraiment-le-keylogger-de-windows-10/"><b>Que contient vraiment le keylogger de Windows 10 ?</b></a><br/>
-  <sub>5 sep 2015</sub>
+  <a href="https://upandclear.org/2025/08/27/listsync-un-bel-outil-avec-webui-pour-gerer-et-connecter-ses-listes-avec-overseerr-jellyseerr/"><img align="left" src="https://upandclear.org/wp-content/uploads/2025/08/une-1343-300x300.jpg" width="120" alt="ListSync : un bel outil avec WebUI pour gérer et connecter ses listes avec Overseerr/Jellyseerr" /></a>
+  <a href="https://upandclear.org/2025/08/27/listsync-un-bel-outil-avec-webui-pour-gerer-et-connecter-ses-listes-avec-overseerr-jellyseerr/"><b>ListSync : un bel outil avec WebUI pour gérer et connecter ses listes avec Overseerr/Jellyseerr</b></a><br/>
+  <sub>27 août 2025</sub>
 </p>
 <br clear="left"/>
 <!-- BLOG:END -->
@@ -66,7 +66,7 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 - ★ 46 · [**tracker-dashboard**](https://github.com/Tracker-Dashboard/tracker-dashboard)
   Tableau de bord qui regroupe les statistiques importantes de trackers au même endroit. Il évite d'ouvrir chaque service séparément pour suivre l'activité.
 
-- ★ 198 · [**Dockge-Enhanced**](https://github.com/Aerya/Dockge-Enhanced)
+- ★ 199 · [**Dockge-Enhanced**](https://github.com/Aerya/Dockge-Enhanced)
   Fork de Dockge qui ajoute surveillance d'images, scans Trivy, sauvegardes Restic et suivi des ressources Docker. Pensé pour centraliser la maintenance d'un homelab.
 
 - ★ 1 · [**Shield-Controller**](https://github.com/Aerya/Shield-Controller)
