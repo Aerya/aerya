@@ -45,9 +45,9 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 #### Au hasard du blog
 
 <p>
-  <a href="https://upandclear.org/2025/08/27/listsync-un-bel-outil-avec-webui-pour-gerer-et-connecter-ses-listes-avec-overseerr-jellyseerr/"><img align="left" src="https://upandclear.org/wp-content/uploads/2025/08/une-1343-300x300.jpg" width="120" alt="ListSync : un bel outil avec WebUI pour gérer et connecter ses listes avec Overseerr/Jellyseerr" /></a>
-  <a href="https://upandclear.org/2025/08/27/listsync-un-bel-outil-avec-webui-pour-gerer-et-connecter-ses-listes-avec-overseerr-jellyseerr/"><b>ListSync : un bel outil avec WebUI pour gérer et connecter ses listes avec Overseerr/Jellyseerr</b></a><br/>
-  <sub>27 août 2025</sub>
+  <a href="https://upandclear.org/2015/09/16/usenet-installer-et-utiliser-sabnzbd/"><img align="left" src="https://upandclear.org/wp-content/uploads/2015/09/une-3383-300x300.jpg" width="120" alt="Usenet : Installer et utiliser SABnzbd+, grabber tout-en-un" /></a>
+  <a href="https://upandclear.org/2015/09/16/usenet-installer-et-utiliser-sabnzbd/"><b>Usenet : Installer et utiliser SABnzbd+, grabber tout-en-un</b></a><br/>
+  <sub>16 sep 2015</sub>
 </p>
 <br clear="left"/>
 <!-- BLOG:END -->
@@ -57,17 +57,17 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 <!-- REPOS:START -->
 ### Dernières mises à jour
 
-- ★ 10 · [**Ether-Remix**](https://github.com/Remix-Media/Ether-Remix)
-  Ether-Remix est un serveur multimédia à la demande basé sur Ether, enrichi d'un catalogue français, de bibliothèques personnalisées et du streaming musical. Il agrège vos sources distantes et fichiers locaux pour une lecture fluide dans vos applications habituelles.
-
 - [**AdGuardFilters-pour-iOS**](https://github.com/Aerya/AdGuardFilters-pour-iOS)
   Filtres AdGuard optimisés pour iOS, destinés à renforcer le blocage sur mobile. Le dépôt sert de source maintenue pour appliquer ces règles facilement.
 
-- ★ 46 · [**tracker-dashboard**](https://github.com/Tracker-Dashboard/tracker-dashboard)
-  Tableau de bord qui regroupe les statistiques importantes de trackers au même endroit. Il évite d'ouvrir chaque service séparément pour suivre l'activité.
-
 - ★ 199 · [**Dockge-Enhanced**](https://github.com/Aerya/Dockge-Enhanced)
   Fork de Dockge qui ajoute surveillance d'images, scans Trivy, sauvegardes Restic et suivi des ressources Docker. Pensé pour centraliser la maintenance d'un homelab.
+
+- ★ 10 · [**Ether-Remix**](https://github.com/Remix-Media/Ether-Remix)
+  Ether-Remix est un serveur multimédia à la demande basé sur Ether, enrichi d'un catalogue français, de bibliothèques personnalisées et du streaming musical. Il agrège vos sources distantes et fichiers locaux pour une lecture fluide dans vos applications habituelles.
+
+- ★ 46 · [**tracker-dashboard**](https://github.com/Tracker-Dashboard/tracker-dashboard)
+  Tableau de bord qui regroupe les statistiques importantes de trackers au même endroit. Il évite d'ouvrir chaque service séparément pour suivre l'activité.
 
 - ★ 1 · [**Shield-Controller**](https://github.com/Aerya/Shield-Controller)
   Shield Controller permet de piloter votre NVIDIA Shield ou Android TV depuis un navigateur, offrant des fonctionnalités comme la gestion des applications, le transfert de fichiers et la personnalisation des réglages. Il est disponible via Docker pour une installation simplifiée.
