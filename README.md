@@ -45,9 +45,9 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 #### Au hasard du blog
 
 <p>
-  <a href="https://upandclear.org/2015/09/16/usenet-installer-et-utiliser-sabnzbd/"><img align="left" src="https://upandclear.org/wp-content/uploads/2015/09/une-3383-300x300.jpg" width="120" alt="Usenet : Installer et utiliser SABnzbd+, grabber tout-en-un" /></a>
-  <a href="https://upandclear.org/2015/09/16/usenet-installer-et-utiliser-sabnzbd/"><b>Usenet : Installer et utiliser SABnzbd+, grabber tout-en-un</b></a><br/>
-  <sub>16 sep 2015</sub>
+  <a href="https://upandclear.org/2026/06/17/davos-automatisation-ftp-avec-webui/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/06/une-3218-300x300.jpg" width="120" alt="Davos : automatisation FTP avec WebUI" /></a>
+  <a href="https://upandclear.org/2026/06/17/davos-automatisation-ftp-avec-webui/"><b>Davos : automatisation FTP avec WebUI</b></a><br/>
+  <sub>17 jun 2026</sub>
 </p>
 <br clear="left"/>
 <!-- BLOG:END -->
