@@ -45,9 +45,9 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 #### Au hasard du blog
 
 <p>
-  <a href="https://upandclear.org/2021/12/23/truenas-scale-creer-un-pool-de-disques/"><img align="left" src="https://upandclear.org/wp-content/uploads/2021/12/une-3935-300x300.jpg" width="120" alt="TrueNAS Scale : créer un pool de disques (RAID-Z2)" /></a>
-  <a href="https://upandclear.org/2021/12/23/truenas-scale-creer-un-pool-de-disques/"><b>TrueNAS Scale : créer un pool de disques (RAID-Z2)</b></a><br/>
-  <sub>23 déc 2021</sub>
+  <a href="https://upandclear.org/2020/09/26/nouvelle-infrastructure-en-ligne/"><img align="left" src="https://upandclear.org/wp-content/uploads/2020/09/une-3828-300x300.jpg" width="120" alt="Nouvelle infrastructure dédié/VPS pour un rapport coût/ressources optimisé" /></a>
+  <a href="https://upandclear.org/2020/09/26/nouvelle-infrastructure-en-ligne/"><b>Nouvelle infrastructure dédié/VPS pour un rapport coût/ressources optimisé</b></a><br/>
+  <sub>26 sep 2020</sub>
 </p>
 <br clear="left"/>
 <!-- BLOG:END -->
