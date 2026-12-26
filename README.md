@@ -45,9 +45,9 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 #### Au hasard du blog
 
 <p>
-  <a href="https://upandclear.org/2015/09/15/usenet-utiliser-le-referenceur-public-francophone-binnewz-script/"><img align="left" src="https://upandclear.org/wp-content/uploads/2015/09/une-3377-300x300.jpg" width="120" alt="Usenet : Utiliser le référenceur public francophone BinnewZ (+script)" /></a>
-  <a href="https://upandclear.org/2015/09/15/usenet-utiliser-le-referenceur-public-francophone-binnewz-script/"><b>Usenet : Utiliser le référenceur public francophone BinnewZ (+script)</b></a><br/>
-  <sub>15 sep 2015</sub>
+  <a href="https://upandclear.org/2021/11/03/plausible-les-stats-non-intrusives/"><img align="left" src="https://upandclear.org/wp-content/uploads/2021/11/une-3915-300x300.jpg" width="120" alt="Plausible : les stats non intrusives" /></a>
+  <a href="https://upandclear.org/2021/11/03/plausible-les-stats-non-intrusives/"><b>Plausible : les stats non intrusives</b></a><br/>
+  <sub>3 nov 2021</sub>
 </p>
 <br clear="left"/>
 <!-- BLOG:END -->
@@ -57,11 +57,11 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 <!-- REPOS:START -->
 ### Dernières mises à jour
 
-- ★ 47 · [**tracker-dashboard**](https://github.com/Tracker-Dashboard/tracker-dashboard)
-  Tableau de bord qui regroupe les statistiques importantes de trackers au même endroit. Il évite d'ouvrir chaque service séparément pour suivre l'activité.
-
 - ★ 10 · [**Ether-Remix**](https://github.com/Remix-Media/Ether-Remix)
   Ether-Remix est un serveur multimédia à la demande basé sur Ether, enrichi d'un catalogue français, de bibliothèques personnalisées et du streaming musical. Il agrège vos sources distantes et fichiers locaux pour une lecture fluide dans vos applications habituelles.
+
+- ★ 47 · [**tracker-dashboard**](https://github.com/Tracker-Dashboard/tracker-dashboard)
+  Tableau de bord qui regroupe les statistiques importantes de trackers au même endroit. Il évite d'ouvrir chaque service séparément pour suivre l'activité.
 
 - [**AdGuardFilters-pour-iOS**](https://github.com/Aerya/AdGuardFilters-pour-iOS)
   Filtres AdGuard optimisés pour iOS, destinés à renforcer le blocage sur mobile. Le dépôt sert de source maintenue pour appliquer ces règles facilement.
