@@ -45,9 +45,9 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 #### Au hasard du blog
 
 <p>
-  <a href="https://upandclear.org/2026/08/04/loostream-addon-stremio-pour-lagregation-de-flux-streaming-userscript-bypass-proxy/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/08/une-4292-300x300.jpg" width="120" alt="LooStream : addon Stremio pour l’agrégation de flux streaming + userscript bypass proxy" /></a>
-  <a href="https://upandclear.org/2026/08/04/loostream-addon-stremio-pour-lagregation-de-flux-streaming-userscript-bypass-proxy/"><b>LooStream : addon Stremio pour l’agrégation de flux streaming + userscript bypass proxy</b></a><br/>
-  <sub>4 août 2026</sub>
+  <a href="https://upandclear.org/2026/04/03/proxyspin-proxy-rotatif-anonymisant-base-sur-tor-avec-support-optionnel-de-proxies-socks4-socks5-interface-web-et-extension-navigateur/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/04/une-2812-300x300.jpg" width="120" alt="ProxySpin : proxy rotatif anonymisant basé sur Tor, avec support optionnel de proxies SOCKS4/SOCKS5 — interface web et extension navigateur" /></a>
+  <a href="https://upandclear.org/2026/04/03/proxyspin-proxy-rotatif-anonymisant-base-sur-tor-avec-support-optionnel-de-proxies-socks4-socks5-interface-web-et-extension-navigateur/"><b>ProxySpin : proxy rotatif anonymisant basé sur Tor, avec support optionnel de proxies SOCKS4/SOCKS5 — interface web et extension navigateur</b></a><br/>
+  <sub>3 avr 2026</sub>
 </p>
 <br clear="left"/>
 <!-- BLOG:END -->
@@ -57,14 +57,14 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 <!-- REPOS:START -->
 ### Dernières mises à jour
 
+- ★ 10 · [**Ether-Remix**](https://github.com/Remix-Media/Ether-Remix)
+  Ether-Remix est un serveur multimédia à la demande basé sur Ether, enrichi d'un catalogue français, de bibliothèques personnalisées et du streaming musical. Il agrège vos sources distantes et fichiers locaux pour une lecture fluide dans vos applications habituelles.
+
 - [**AdGuardFilters-pour-iOS**](https://github.com/Aerya/AdGuardFilters-pour-iOS)
   Filtres AdGuard optimisés pour iOS, destinés à renforcer le blocage sur mobile. Le dépôt sert de source maintenue pour appliquer ces règles facilement.
 
 - ★ 47 · [**tracker-dashboard**](https://github.com/Tracker-Dashboard/tracker-dashboard)
   Tableau de bord qui regroupe les statistiques importantes de trackers au même endroit. Il évite d'ouvrir chaque service séparément pour suivre l'activité.
-
-- ★ 10 · [**Ether-Remix**](https://github.com/Remix-Media/Ether-Remix)
-  Ether-Remix est un serveur multimédia à la demande basé sur Ether, enrichi d'un catalogue français, de bibliothèques personnalisées et du streaming musical. Il agrège vos sources distantes et fichiers locaux pour une lecture fluide dans vos applications habituelles.
 
 - ★ 202 · [**Dockge-Enhanced**](https://github.com/Aerya/Dockge-Enhanced)
   Fork de Dockge qui ajoute surveillance d'images, scans Trivy, sauvegardes Restic et suivi des ressources Docker. Pensé pour centraliser la maintenance d'un homelab.
