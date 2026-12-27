@@ -45,9 +45,9 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 #### Au hasard du blog
 
 <p>
-  <a href="https://upandclear.org/2026/04/03/proxyspin-proxy-rotatif-anonymisant-base-sur-tor-avec-support-optionnel-de-proxies-socks4-socks5-interface-web-et-extension-navigateur/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/04/une-2812-300x300.jpg" width="120" alt="ProxySpin : proxy rotatif anonymisant basé sur Tor, avec support optionnel de proxies SOCKS4/SOCKS5 — interface web et extension navigateur" /></a>
-  <a href="https://upandclear.org/2026/04/03/proxyspin-proxy-rotatif-anonymisant-base-sur-tor-avec-support-optionnel-de-proxies-socks4-socks5-interface-web-et-extension-navigateur/"><b>ProxySpin : proxy rotatif anonymisant basé sur Tor, avec support optionnel de proxies SOCKS4/SOCKS5 — interface web et extension navigateur</b></a><br/>
-  <sub>3 avr 2026</sub>
+  <a href="https://upandclear.org/2016/11/25/proxmox-4-backup-en-nfs-sur-lespace-de-sauvegarde-soyoustart-ovh/"><img align="left" src="https://upandclear.org/wp-content/uploads/2016/11/une-3652-300x300.jpg" width="120" alt="Proxmox 4 : backup en NFS sur l’espace de sauvegarde SoYouStart (OVH)" /></a>
+  <a href="https://upandclear.org/2016/11/25/proxmox-4-backup-en-nfs-sur-lespace-de-sauvegarde-soyoustart-ovh/"><b>Proxmox 4 : backup en NFS sur l’espace de sauvegarde SoYouStart (OVH)</b></a><br/>
+  <sub>25 nov 2016</sub>
 </p>
 <br clear="left"/>
 <!-- BLOG:END -->
@@ -66,7 +66,7 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 - ★ 47 · [**tracker-dashboard**](https://github.com/Tracker-Dashboard/tracker-dashboard)
   Tableau de bord qui regroupe les statistiques importantes de trackers au même endroit. Il évite d'ouvrir chaque service séparément pour suivre l'activité.
 
-- ★ 202 · [**Dockge-Enhanced**](https://github.com/Aerya/Dockge-Enhanced)
+- ★ 203 · [**Dockge-Enhanced**](https://github.com/Aerya/Dockge-Enhanced)
   Fork de Dockge qui ajoute surveillance d'images, scans Trivy, sauvegardes Restic et suivi des ressources Docker. Pensé pour centraliser la maintenance d'un homelab.
 
 - ★ 1 · [**Shield-Controller**](https://github.com/Aerya/Shield-Controller)
