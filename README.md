@@ -45,9 +45,9 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 #### Au hasard du blog
 
 <p>
-  <a href="https://upandclear.org/2020/10/28/rclone-outre-passer-la-limite-dupload-de-750gb-24h/"><img align="left" src="https://upandclear.org/wp-content/uploads/2020/10/une-3840-300x300.jpg" width="120" alt="rClone : outre-passer la limite d’upload de 750GB/24h" /></a>
-  <a href="https://upandclear.org/2020/10/28/rclone-outre-passer-la-limite-dupload-de-750gb-24h/"><b>rClone : outre-passer la limite d’upload de 750GB/24h</b></a><br/>
-  <sub>28 oct 2020</sub>
+  <a href="https://upandclear.org/2026/08/04/loostream-addon-stremio-pour-lagregation-de-flux-streaming-userscript-bypass-proxy/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/08/une-4292-300x300.jpg" width="120" alt="LooStream : addon Stremio pour l’agrégation de flux streaming + userscript bypass proxy" /></a>
+  <a href="https://upandclear.org/2026/08/04/loostream-addon-stremio-pour-lagregation-de-flux-streaming-userscript-bypass-proxy/"><b>LooStream : addon Stremio pour l’agrégation de flux streaming + userscript bypass proxy</b></a><br/>
+  <sub>4 août 2026</sub>
 </p>
 <br clear="left"/>
 <!-- BLOG:END -->
@@ -57,16 +57,16 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 <!-- REPOS:START -->
 ### Dernières mises à jour
 
-- ★ 10 · [**Ether-Remix**](https://github.com/Remix-Media/Ether-Remix)
-  Ether-Remix est un serveur multimédia à la demande basé sur Ether, enrichi d'un catalogue français, de bibliothèques personnalisées et du streaming musical. Il agrège vos sources distantes et fichiers locaux pour une lecture fluide dans vos applications habituelles.
+- [**AdGuardFilters-pour-iOS**](https://github.com/Aerya/AdGuardFilters-pour-iOS)
+  Filtres AdGuard optimisés pour iOS, destinés à renforcer le blocage sur mobile. Le dépôt sert de source maintenue pour appliquer ces règles facilement.
 
 - ★ 47 · [**tracker-dashboard**](https://github.com/Tracker-Dashboard/tracker-dashboard)
   Tableau de bord qui regroupe les statistiques importantes de trackers au même endroit. Il évite d'ouvrir chaque service séparément pour suivre l'activité.
 
-- [**AdGuardFilters-pour-iOS**](https://github.com/Aerya/AdGuardFilters-pour-iOS)
-  Filtres AdGuard optimisés pour iOS, destinés à renforcer le blocage sur mobile. Le dépôt sert de source maintenue pour appliquer ces règles facilement.
+- ★ 10 · [**Ether-Remix**](https://github.com/Remix-Media/Ether-Remix)
+  Ether-Remix est un serveur multimédia à la demande basé sur Ether, enrichi d'un catalogue français, de bibliothèques personnalisées et du streaming musical. Il agrège vos sources distantes et fichiers locaux pour une lecture fluide dans vos applications habituelles.
 
-- ★ 201 · [**Dockge-Enhanced**](https://github.com/Aerya/Dockge-Enhanced)
+- ★ 202 · [**Dockge-Enhanced**](https://github.com/Aerya/Dockge-Enhanced)
   Fork de Dockge qui ajoute surveillance d'images, scans Trivy, sauvegardes Restic et suivi des ressources Docker. Pensé pour centraliser la maintenance d'un homelab.
 
 - ★ 1 · [**Shield-Controller**](https://github.com/Aerya/Shield-Controller)
