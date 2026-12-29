@@ -45,9 +45,9 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 #### Au hasard du blog
 
 <p>
-  <a href="https://upandclear.org/2026/12/02/ether-remix-ma-mediatheque-mes-regles-ma-musique-quelques-semaines-apres/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/12/ether-remix-entete-300x300.jpg" width="120" alt="Ether-Remix : ma médiathèque, mes règles, ma musique – 28 jours plus tard" /></a>
-  <a href="https://upandclear.org/2026/12/02/ether-remix-ma-mediatheque-mes-regles-ma-musique-quelques-semaines-apres/"><b>Ether-Remix : ma médiathèque, mes règles, ma musique – 28 jours plus tard</b></a><br/>
-  <sub>2 déc 2026</sub>
+  <a href="https://upandclear.org/2016/05/31/usenet-installer-et-utiliser-nzbget-grabber-tout-en-un/"><img align="left" src="https://upandclear.org/wp-content/uploads/2016/05/une-3557-300x300.jpg" width="120" alt="Usenet : Installer et utiliser NZBget, grabber tout-en-un" /></a>
+  <a href="https://upandclear.org/2016/05/31/usenet-installer-et-utiliser-nzbget-grabber-tout-en-un/"><b>Usenet : Installer et utiliser NZBget, grabber tout-en-un</b></a><br/>
+  <sub>31 mai 2016</sub>
 </p>
 <br clear="left"/>
 <!-- BLOG:END -->
@@ -56,6 +56,9 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 
 <!-- REPOS:START -->
 ### Dernières mises à jour
+
+- ★ 10 · [**Ether-Remix**](https://github.com/Remix-Media/Ether-Remix)
+  Ether-Remix est un serveur multimédia à la demande basé sur Ether, enrichi d'un catalogue français, de bibliothèques personnalisées et du streaming musical. Il agrège vos sources distantes et fichiers locaux pour une lecture fluide dans vos applications habituelles.
 
 - ★ 1 · [**Shield-Controller**](https://github.com/Aerya/Shield-Controller)
   Shield Controller permet de piloter votre NVIDIA Shield ou Android TV depuis un navigateur, offrant des fonctionnalités comme la gestion des applications, le transfert de fichiers et la personnalisation des réglages. Il est disponible via Docker pour une installation simplifiée.
@@ -66,10 +69,7 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 - ★ 47 · [**tracker-dashboard**](https://github.com/Tracker-Dashboard/tracker-dashboard)
   Tableau de bord qui regroupe les statistiques importantes de trackers au même endroit. Il évite d'ouvrir chaque service séparément pour suivre l'activité.
 
-- ★ 10 · [**Ether-Remix**](https://github.com/Remix-Media/Ether-Remix)
-  Ether-Remix est un serveur multimédia à la demande basé sur Ether, enrichi d'un catalogue français, de bibliothèques personnalisées et du streaming musical. Il agrège vos sources distantes et fichiers locaux pour une lecture fluide dans vos applications habituelles.
-
-- ★ 204 · [**Dockge-Enhanced**](https://github.com/Aerya/Dockge-Enhanced)
+- ★ 205 · [**Dockge-Enhanced**](https://github.com/Aerya/Dockge-Enhanced)
   Fork de Dockge qui ajoute surveillance d'images, scans Trivy, sauvegardes Restic et suivi des ressources Docker. Pensé pour centraliser la maintenance d'un homelab.
 
 - ★ 5 · [**stremio-rss-catalog**](https://github.com/Aerya/stremio-rss-catalog)
