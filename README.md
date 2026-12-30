@@ -45,9 +45,9 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 #### Au hasard du blog
 
 <p>
-  <a href="https://upandclear.org/2017/02/14/android-lucky-patcher-retirez-les-publicites-et-plus-si-affinites/"><img align="left" src="https://upandclear.org/wp-content/uploads/2017/02/une-3691-300x300.jpg" width="120" alt="Android Lucky Patcher : retirez les publicités (et plus si affinités)" /></a>
-  <a href="https://upandclear.org/2017/02/14/android-lucky-patcher-retirez-les-publicites-et-plus-si-affinites/"><b>Android Lucky Patcher : retirez les publicités (et plus si affinités)</b></a><br/>
-  <sub>14 fév 2017</sub>
+  <a href="https://upandclear.org/2016/10/19/installer-ffmpeg-sur-debian-par-exemple-pour-emby/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/11/upandclear-generique-300x300.jpg" width="120" alt="Installer FFMPEG sur Debian (par exemple pour Emby)" /></a>
+  <a href="https://upandclear.org/2016/10/19/installer-ffmpeg-sur-debian-par-exemple-pour-emby/"><b>Installer FFMPEG sur Debian (par exemple pour Emby)</b></a><br/>
+  <sub>19 oct 2016</sub>
 </p>
 <br clear="left"/>
 <!-- BLOG:END -->
@@ -57,11 +57,11 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 <!-- REPOS:START -->
 ### Dernières mises à jour
 
-- ★ 47 · [**tracker-dashboard**](https://github.com/Tracker-Dashboard/tracker-dashboard)
-  Tableau de bord qui regroupe les statistiques importantes de trackers au même endroit. Il évite d'ouvrir chaque service séparément pour suivre l'activité.
-
 - ★ 10 · [**Ether-Remix**](https://github.com/Remix-Media/Ether-Remix)
   Ether-Remix est un serveur multimédia à la demande basé sur Ether, enrichi d'un catalogue français, de bibliothèques personnalisées et du streaming musical. Il agrège vos sources distantes et fichiers locaux pour une lecture fluide dans vos applications habituelles.
+
+- ★ 47 · [**tracker-dashboard**](https://github.com/Tracker-Dashboard/tracker-dashboard)
+  Tableau de bord qui regroupe les statistiques importantes de trackers au même endroit. Il évite d'ouvrir chaque service séparément pour suivre l'activité.
 
 - [**AdGuardFilters-pour-iOS**](https://github.com/Aerya/AdGuardFilters-pour-iOS)
   Filtres AdGuard optimisés pour iOS, destinés à renforcer le blocage sur mobile. Le dépôt sert de source maintenue pour appliquer ces règles facilement.
