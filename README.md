@@ -45,9 +45,9 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 #### Au hasard du blog
 
 <p>
-  <a href="https://upandclear.org/2016/10/19/installer-ffmpeg-sur-debian-par-exemple-pour-emby/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/11/upandclear-generique-300x300.jpg" width="120" alt="Installer FFMPEG sur Debian (par exemple pour Emby)" /></a>
-  <a href="https://upandclear.org/2016/10/19/installer-ffmpeg-sur-debian-par-exemple-pour-emby/"><b>Installer FFMPEG sur Debian (par exemple pour Emby)</b></a><br/>
-  <sub>19 oct 2016</sub>
+  <a href="https://upandclear.org/2016/06/26/scp-ssh-booster-la-vitesse-de-transfert/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/11/upandclear-generique-300x300.jpg" width="120" alt="SCP (SSH) : booster la vitesse de transfert" /></a>
+  <a href="https://upandclear.org/2016/06/26/scp-ssh-booster-la-vitesse-de-transfert/"><b>SCP (SSH) : booster la vitesse de transfert</b></a><br/>
+  <sub>26 jun 2016</sub>
 </p>
 <br clear="left"/>
 <!-- BLOG:END -->
