@@ -45,9 +45,9 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 #### Au hasard du blog
 
 <p>
-  <a href="https://upandclear.org/2021/12/27/proxmox-optimisation/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/11/upandclear-generique-300x300.jpg" width="120" alt="Proxmox : optimisation (script xshok)" /></a>
-  <a href="https://upandclear.org/2021/12/27/proxmox-optimisation/"><b>Proxmox : optimisation (script xshok)</b></a><br/>
-  <sub>27 déc 2021</sub>
+  <a href="https://upandclear.org/2025/10/06/banni-de-reddit/"><img align="left" src="https://upandclear.org/wp-content/uploads/2025/10/une-1835-300x300.jpg" width="120" alt="Banni de Reddit ?!" /></a>
+  <a href="https://upandclear.org/2025/10/06/banni-de-reddit/"><b>Banni de Reddit ?!</b></a><br/>
+  <sub>6 oct 2025</sub>
 </p>
 <br clear="left"/>
 <!-- BLOG:END -->
@@ -57,7 +57,7 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 <!-- REPOS:START -->
 ### Dernières mises à jour
 
-- ★ 206 · [**Dockge-Enhanced**](https://github.com/Aerya/Dockge-Enhanced)
+- ★ 207 · [**Dockge-Enhanced**](https://github.com/Aerya/Dockge-Enhanced)
   Fork de Dockge qui ajoute surveillance d'images, scans Trivy, sauvegardes Restic et suivi des ressources Docker. Pensé pour centraliser la maintenance d'un homelab.
 
 - ★ 10 · [**Ether-Remix**](https://github.com/Remix-Media/Ether-Remix)
