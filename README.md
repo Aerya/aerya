@@ -45,9 +45,9 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 #### Au hasard du blog
 
 <p>
-  <a href="https://upandclear.org/2025/09/14/checkrr-controle-et-reparation-de-bibliotheque/"><img align="left" src="https://upandclear.org/wp-content/uploads/2025/09/une-1609-300x300.jpg" width="120" alt="Checkrr : Contrôle et réparation de bibliothèque" /></a>
-  <a href="https://upandclear.org/2025/09/14/checkrr-controle-et-reparation-de-bibliotheque/"><b>Checkrr : Contrôle et réparation de bibliothèque</b></a><br/>
-  <sub>14 sep 2025</sub>
+  <a href="https://upandclear.org/2016/05/31/usenet-installer-et-utiliser-nzbget-grabber-tout-en-un/"><img align="left" src="https://upandclear.org/wp-content/uploads/2016/05/une-3557-300x300.jpg" width="120" alt="Usenet : Installer et utiliser NZBget, grabber tout-en-un" /></a>
+  <a href="https://upandclear.org/2016/05/31/usenet-installer-et-utiliser-nzbget-grabber-tout-en-un/"><b>Usenet : Installer et utiliser NZBget, grabber tout-en-un</b></a><br/>
+  <sub>31 mai 2016</sub>
 </p>
 <br clear="left"/>
 <!-- BLOG:END -->
@@ -57,17 +57,17 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 <!-- REPOS:START -->
 ### Dernières mises à jour
 
+- ★ 10 · [**Ether-Remix**](https://github.com/Remix-Media/Ether-Remix)
+  Ether-Remix est un serveur multimédia à la demande basé sur Ether, enrichi d'un catalogue français, de bibliothèques personnalisées et du streaming musical. Il agrège vos sources distantes et fichiers locaux pour une lecture fluide dans vos applications habituelles.
+
 - ★ 47 · [**tracker-dashboard**](https://github.com/Tracker-Dashboard/tracker-dashboard)
   Tableau de bord qui regroupe les statistiques importantes de trackers au même endroit. Il évite d'ouvrir chaque service séparément pour suivre l'activité.
 
 - [**AdGuardFilters-pour-iOS**](https://github.com/Aerya/AdGuardFilters-pour-iOS)
   Filtres AdGuard optimisés pour iOS, destinés à renforcer le blocage sur mobile. Le dépôt sert de source maintenue pour appliquer ces règles facilement.
 
-- ★ 207 · [**Dockge-Enhanced**](https://github.com/Aerya/Dockge-Enhanced)
+- ★ 208 · [**Dockge-Enhanced**](https://github.com/Aerya/Dockge-Enhanced)
   Fork de Dockge qui ajoute surveillance d'images, scans Trivy, sauvegardes Restic et suivi des ressources Docker. Pensé pour centraliser la maintenance d'un homelab.
-
-- ★ 10 · [**Ether-Remix**](https://github.com/Remix-Media/Ether-Remix)
-  Ether-Remix est un serveur multimédia à la demande basé sur Ether, enrichi d'un catalogue français, de bibliothèques personnalisées et du streaming musical. Il agrège vos sources distantes et fichiers locaux pour une lecture fluide dans vos applications habituelles.
 
 - ★ 19 · [**Gluetun-Companion**](https://github.com/Aerya/Gluetun-Companion)
   Gluetun-Companion est une interface web pour piloter Gluetun, permettant de comparer les serveurs VPN, de gérer les connexions WireGuard/OpenVPN et de suivre le débit du tunnel. Il offre des fonctionnalités pour automatiser les bascules, analyser le trafic par application et surveiller le service à distance.
