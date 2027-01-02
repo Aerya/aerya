@@ -114,6 +114,12 @@
       "summary": "Projet public GitHub maintenu dans le cadre de mes outils et expérimentations personnelles.",
       "updated_at": "2026-06-10T12:39:11+00:00"
     },
+    "Aerya/Scrobr-iOS-Enhanced": {
+      "fingerprint": "18ab7046c30799daf0fb4fe5c55e4963782c8f81c2d4c5b5537f6fb190f26e66",
+      "source": "manual",
+      "summary": "Client Scrob pour iPhone et iPad. L'application prend en charge SeerrNG en direct et Seerr ou SeerrCatalog via Scrob. L'IPA s'installe avec AltStore, SideStore ou Sideloadly.",
+      "updated_at": "2027-01-02T07:23:36+00:00"
+    },
     "Aerya/Shield-Controller": {
       "fingerprint": "6438cec4ebd6609b5a706c806d70bd0b9f4e7b07cca485129da879bf9b01e6fb",
       "source": "openrouter",
@@ -233,12 +239,6 @@
       "source": "openrouter",
       "summary": "Ce fork de Scrob ajoute la reprise SIMKL, l'ajout direct à SeerrCatalog, les demandes Seerr, l'historique Bingebase automatique et les mises à jour officielles automatiques. ARVIO est maintenant intégré à Scrob officiel.",
       "updated_at": "2026-12-17T18:52:53+00:00"
-    },
-    "Aerya/scrobr": {
-      "fingerprint": "3129e2974b8509ad39f16712e83c0621a8390f7a0dacb7135e177eaa165d1595",
-      "source": "manual",
-      "summary": "Portage iOS de Scrobr, client Scrob pour iPhone et iPad. Fournit une IPA installable avec AltStore, SideStore ou Sideloadly, une interface française et les demandes de films et séries via Scrob.",
-      "updated_at": "2026-12-18T22:40:07+00:00"
     },
     "Aerya/stremio-rss-catalog": {
       "fingerprint": "9a19206557c88e1f961ddd327939e93ca9827fec32588d5cb68fedb97d9c27b6",

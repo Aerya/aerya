@@ -63,6 +63,9 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 - ★ 47 · [**tracker-dashboard**](https://github.com/Tracker-Dashboard/tracker-dashboard)
   Tableau de bord qui regroupe les statistiques importantes de trackers au même endroit. Il évite d'ouvrir chaque service séparément pour suivre l'activité.
 
+- ★ 5 · [**Scrobr-iOS-Enhanced**](https://github.com/Aerya/Scrobr-iOS-Enhanced)
+  Client Scrob pour iPhone et iPad. L'application prend en charge SeerrNG en direct et Seerr ou SeerrCatalog via Scrob. L'IPA s'installe avec AltStore, SideStore ou Sideloadly.
+
 - [**AdGuardFilters-pour-iOS**](https://github.com/Aerya/AdGuardFilters-pour-iOS)
   Filtres AdGuard optimisés pour iOS, destinés à renforcer le blocage sur mobile. Le dépôt sert de source maintenue pour appliquer ces règles facilement.
 
