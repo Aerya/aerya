@@ -45,9 +45,9 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 #### Au hasard du blog
 
 <p>
-  <a href="https://upandclear.org/2019/08/11/rclone-sur-android/"><img align="left" src="https://upandclear.org/wp-content/uploads/2019/08/une-3814-300x300.jpg" width="120" alt="rClone sur Android" /></a>
-  <a href="https://upandclear.org/2019/08/11/rclone-sur-android/"><b>rClone sur Android</b></a><br/>
-  <sub>11 août 2019</sub>
+  <a href="https://upandclear.org/2019/10/31/script-de-nettoyage-dune-seedbox-sous-docker/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/11/upandclear-generique-300x300.jpg" width="120" alt="Script de nettoyage d’une seedbox sous Docker" /></a>
+  <a href="https://upandclear.org/2019/10/31/script-de-nettoyage-dune-seedbox-sous-docker/"><b>Script de nettoyage d’une seedbox sous Docker</b></a><br/>
+  <sub>31 oct 2019</sub>
 </p>
 <br clear="left"/>
 <!-- BLOG:END -->
@@ -57,14 +57,20 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 <!-- REPOS:START -->
 ### Dernières mises à jour
 
+- ★ 5 · [**Stremio-Seerr-Catalog**](https://github.com/Aerya/Stremio-Seerr-Catalog)
+  Addon Stremio qui expose les requêtes Over, Jelly ou Seerr sous forme de catalogues. Il fait le lien entre l'écosystème Seerr/Radarr/Sonarr et Stremio.
+
+- ★ 5 · [**Scrobr-iOS-Enhanced**](https://github.com/Aerya/Scrobr-iOS-Enhanced)
+  Client Scrob pour iPhone et iPad. L'application prend en charge SeerrNG en direct et Seerr ou SeerrCatalog via Scrob. L'IPA s'installe avec AltStore, SideStore ou Sideloadly.
+
+- [**Scrob-Enhanced**](https://github.com/Aerya/Scrob-Enhanced)
+  Fork de Scrob avec import automatique depuis ARVIO, reprise de lecture depuis SIMKL et envoi de l'historique à Bingebase. Les demandes passent par Seerr ou SeerrCatalog.
+
 - ★ 47 · [**tracker-dashboard**](https://github.com/Tracker-Dashboard/tracker-dashboard)
   Tableau de bord qui regroupe les statistiques importantes de trackers au même endroit. Il évite d'ouvrir chaque service séparément pour suivre l'activité.
 
 - ★ 10 · [**Ether-Remix**](https://github.com/Remix-Media/Ether-Remix)
   Ether-Remix est un serveur multimédia à la demande basé sur Ether, enrichi d'un catalogue français, de bibliothèques personnalisées et du streaming musical. Il agrège vos sources distantes et fichiers locaux pour une lecture fluide dans vos applications habituelles.
-
-- ★ 5 · [**Scrobr-iOS-Enhanced**](https://github.com/Aerya/Scrobr-iOS-Enhanced)
-  Client Scrob pour iPhone et iPad. L'application prend en charge SeerrNG en direct et Seerr ou SeerrCatalog via Scrob. L'IPA s'installe avec AltStore, SideStore ou Sideloadly.
 
 - [**AdGuardFilters-pour-iOS**](https://github.com/Aerya/AdGuardFilters-pour-iOS)
   Filtres AdGuard optimisés pour iOS, destinés à renforcer le blocage sur mobile. Le dépôt sert de source maintenue pour appliquer ces règles facilement.
@@ -75,19 +81,16 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 - ★ 19 · [**Gluetun-Companion**](https://github.com/Aerya/Gluetun-Companion)
   Gluetun-Companion est une interface web pour piloter Gluetun, permettant de comparer les serveurs VPN, de gérer les connexions WireGuard/OpenVPN et de suivre le débit du tunnel. Il offre des fonctionnalités pour automatiser les bascules, analyser le trafic par application et surveiller le service à distance.
 
-- ★ 1 · [**Shield-Controller**](https://github.com/Aerya/Shield-Controller)
-  Shield Controller permet de piloter votre NVIDIA Shield ou Android TV depuis un navigateur, offrant des fonctionnalités comme la gestion des applications, le transfert de fichiers et la personnalisation des réglages. Il est disponible via Docker pour une installation simplifiée.
-
-- ★ 5 · [**stremio-rss-catalog**](https://github.com/Aerya/stremio-rss-catalog)
-  Addon Stremio qui génère des catalogues depuis des flux RSS, Prowlarr ou NZBHydra2. Il permet d'intégrer des sources personnalisées directement dans Stremio.
-
 ---
 
 <details>
 <summary>Autres repos</summary>
 
-- [**Scrob-Enhanced**](https://github.com/Aerya/Scrob-Enhanced)
-  Fork de Scrob avec import automatique depuis ARVIO, reprise de lecture depuis SIMKL et envoi de l'historique à Bingebase. Les demandes passent par Seerr ou SeerrCatalog.
+- ★ 1 · [**Shield-Controller**](https://github.com/Aerya/Shield-Controller)
+  Shield Controller permet de piloter votre NVIDIA Shield ou Android TV depuis un navigateur, offrant des fonctionnalités comme la gestion des applications, le transfert de fichiers et la personnalisation des réglages. Il est disponible via Docker pour une installation simplifiée.
+
+- ★ 5 · [**stremio-rss-catalog**](https://github.com/Aerya/stremio-rss-catalog)
+  Addon Stremio qui génère des catalogues depuis des flux RSS, Prowlarr ou NZBHydra2. Il permet d'intégrer des sources personnalisées directement dans Stremio.
 
 - ★ 5 · [**nexotv-enhanced**](https://github.com/Aerya/nexotv-enhanced)
   NexoTV Enhanced est un addon Stremio pour IPTV, fork de joaosavi/nexotv, offrant des chaînes TV en direct, des catalogues de films et séries, et des options de configuration avancées. Il inclut la gestion multi-source, la sélection de catégories, l'enrichissement TMDB et des sauvegardes de configuration.
@@ -106,9 +109,6 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 
 - [**PHPSysInfo-Docker**](https://github.com/Aerya/PHPSysInfo-Docker)
   Conteneur Docker pour phpSysInfo, qui affiche les informations système et matérielles d'un hôte dans une interface web.
-
-- ★ 5 · [**Stremio-Seerr-Catalog**](https://github.com/Aerya/Stremio-Seerr-Catalog)
-  Addon Stremio qui expose les requêtes Over, Jelly ou Seerr sous forme de catalogues. Il fait le lien entre l'écosystème Seerr/Radarr/Sonarr et Stremio.
 
 - [**HomeGuard**](https://github.com/Aerya/HomeGuard)
   Serveur WireGuard en Docker pour utiliser son propre serveur DNS (AdGuard Home, Pi-hole…) depuis un smartphone, même en dehors du réseau local.
