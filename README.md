@@ -45,9 +45,9 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 #### Au hasard du blog
 
 <p>
-  <a href="https://upandclear.org/2019/10/31/script-de-nettoyage-dune-seedbox-sous-docker/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/11/upandclear-generique-300x300.jpg" width="120" alt="Script de nettoyage d’une seedbox sous Docker" /></a>
-  <a href="https://upandclear.org/2019/10/31/script-de-nettoyage-dune-seedbox-sous-docker/"><b>Script de nettoyage d’une seedbox sous Docker</b></a><br/>
-  <sub>31 oct 2019</sub>
+  <a href="https://upandclear.org/2016/02/01/effectuer-un-speedtest-sur-un-nas-synology-ou-un-serveur-linux/"><img align="left" src="https://upandclear.org/wp-content/uploads/2026/11/upandclear-generique-300x300.jpg" width="120" alt="Effectuer un Speedtest sur un NAS Synology (ou un serveur Linux)" /></a>
+  <a href="https://upandclear.org/2016/02/01/effectuer-un-speedtest-sur-un-nas-synology-ou-un-serveur-linux/"><b>Effectuer un Speedtest sur un NAS Synology (ou un serveur Linux)</b></a><br/>
+  <sub>1 fév 2016</sub>
 </p>
 <br clear="left"/>
 <!-- BLOG:END -->
@@ -57,17 +57,8 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 <!-- REPOS:START -->
 ### Dernières mises à jour
 
-- ★ 5 · [**Stremio-Seerr-Catalog**](https://github.com/Aerya/Stremio-Seerr-Catalog)
-  Addon Stremio qui expose les requêtes Over, Jelly ou Seerr sous forme de catalogues. Il fait le lien entre l'écosystème Seerr/Radarr/Sonarr et Stremio.
-
-- ★ 5 · [**Scrobr-iOS-Enhanced**](https://github.com/Aerya/Scrobr-iOS-Enhanced)
-  Client Scrob pour iPhone et iPad. L'application prend en charge SeerrNG en direct et Seerr ou SeerrCatalog via Scrob. L'IPA s'installe avec AltStore, SideStore ou Sideloadly.
-
-- [**Scrob-Enhanced**](https://github.com/Aerya/Scrob-Enhanced)
-  Fork de Scrob avec import automatique depuis ARVIO, reprise de lecture depuis SIMKL et envoi de l'historique à Bingebase. Les demandes passent par Seerr ou SeerrCatalog.
-
-- ★ 47 · [**tracker-dashboard**](https://github.com/Tracker-Dashboard/tracker-dashboard)
-  Tableau de bord qui regroupe les statistiques importantes de trackers au même endroit. Il évite d'ouvrir chaque service séparément pour suivre l'activité.
+- ★ 208 · [**Dockge-Enhanced**](https://github.com/Aerya/Dockge-Enhanced)
+  Fork de Dockge qui ajoute surveillance d'images, scans Trivy, sauvegardes Restic et suivi des ressources Docker. Pensé pour centraliser la maintenance d'un homelab.
 
 - ★ 10 · [**Ether-Remix**](https://github.com/Remix-Media/Ether-Remix)
   Ether-Remix est un serveur multimédia à la demande basé sur Ether, enrichi d'un catalogue français, de bibliothèques personnalisées et du streaming musical. Il agrège vos sources distantes et fichiers locaux pour une lecture fluide dans vos applications habituelles.
@@ -75,8 +66,17 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 - [**AdGuardFilters-pour-iOS**](https://github.com/Aerya/AdGuardFilters-pour-iOS)
   Filtres AdGuard optimisés pour iOS, destinés à renforcer le blocage sur mobile. Le dépôt sert de source maintenue pour appliquer ces règles facilement.
 
-- ★ 208 · [**Dockge-Enhanced**](https://github.com/Aerya/Dockge-Enhanced)
-  Fork de Dockge qui ajoute surveillance d'images, scans Trivy, sauvegardes Restic et suivi des ressources Docker. Pensé pour centraliser la maintenance d'un homelab.
+- [**Scrob-Enhanced**](https://github.com/Aerya/Scrob-Enhanced)
+  Fork de Scrob avec import automatique depuis ARVIO, reprise de lecture depuis SIMKL et envoi de l'historique à Bingebase. Les demandes passent par Seerr ou SeerrCatalog.
+
+- ★ 5 · [**Scrobr-iOS-Enhanced**](https://github.com/Aerya/Scrobr-iOS-Enhanced)
+  Client Scrob pour iPhone et iPad. L'application prend en charge SeerrNG en direct et Seerr ou SeerrCatalog via Scrob. L'IPA s'installe avec AltStore, SideStore ou Sideloadly.
+
+- ★ 5 · [**Stremio-Seerr-Catalog**](https://github.com/Aerya/Stremio-Seerr-Catalog)
+  Addon Stremio qui expose les requêtes Over, Jelly ou Seerr sous forme de catalogues. Il fait le lien entre l'écosystème Seerr/Radarr/Sonarr et Stremio.
+
+- ★ 47 · [**tracker-dashboard**](https://github.com/Tracker-Dashboard/tracker-dashboard)
+  Tableau de bord qui regroupe les statistiques importantes de trackers au même endroit. Il évite d'ouvrir chaque service séparément pour suivre l'activité.
 
 - ★ 19 · [**Gluetun-Companion**](https://github.com/Aerya/Gluetun-Companion)
   Gluetun-Companion est une interface web pour piloter Gluetun, permettant de comparer les serveurs VPN, de gérer les connexions WireGuard/OpenVPN et de suivre le débit du tunnel. Il offre des fonctionnalités pour automatiser les bascules, analyser le trafic par application et surveiller le service à distance.
