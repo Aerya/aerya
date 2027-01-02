@@ -86,8 +86,8 @@ J'écris aussi sur tout ça sur **[upandclear.org](https://upandclear.org)**.
 <details>
 <summary>Autres repos</summary>
 
-- [**scrob-arvio**](https://github.com/Aerya/scrob-arvio)
-  Ce fork de Scrob ajoute la reprise SIMKL, l'ajout direct à SeerrCatalog, les demandes Seerr, l'historique Bingebase automatique et les mises à jour officielles automatiques. ARVIO est maintenant intégré à Scrob officiel.
+- [**Scrob-Enhanced**](https://github.com/Aerya/Scrob-Enhanced)
+  Fork de Scrob avec import automatique depuis ARVIO, reprise de lecture depuis SIMKL et envoi de l'historique à Bingebase. Les demandes passent par Seerr ou SeerrCatalog.
 
 - ★ 5 · [**nexotv-enhanced**](https://github.com/Aerya/nexotv-enhanced)
   NexoTV Enhanced est un addon Stremio pour IPTV, fork de joaosavi/nexotv, offrant des chaînes TV en direct, des catalogues de films et séries, et des options de configuration avancées. Il inclut la gestion multi-source, la sélection de catégories, l'enrichissement TMDB et des sauvegardes de configuration.
